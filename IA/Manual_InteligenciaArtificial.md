@@ -245,6 +245,14 @@ No se realizó extracción OCR ni interpretación visual en este entorno. Por po
 | Explicar problema paso a paso | Prompt directo + modelo Gemini multimodal | Revisión Paso a Paso de X |
 | Sintetizar temas visualmente | Mapas mentales NotebookLM (solo nombre/contexto) | NotebookLM Mind Map PNGs |
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_ia.svg" alt="Infografía de síntesis analítica: Inteligencia Artificial" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

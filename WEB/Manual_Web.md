@@ -573,6 +573,14 @@ CRUD: Create/Read/Update/Delete con validación, PRG y seguridad.
 
 ---
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_web.svg" alt="Infografía de síntesis analítica: Desarrollo Web" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

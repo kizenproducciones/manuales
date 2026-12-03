@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460" font-family="Arial, sans-serif">
+  <defs><style>
+    .title{font-size:28px;font-weight:700;fill:#1f2937}.sub{font-size:14px;fill:#4b5563}
+    .app{fill:#ede9fe;stroke:#7c3aed;stroke-width:2;rx:14;ry:14}
+    .b{fill:#fff;stroke:#7c3aed;stroke-width:2;rx:12;ry:12}
+    .t{font-size:15px;font-weight:700;fill:#111827}.s{font-size:12px;fill:#374151}
+    .arrow{stroke:#374151;stroke-width:2;fill:none;marker-end:url(#m)}
+  </style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#374151"/></marker></defs>
+  <rect width="980" height="460" fill="#f8fafc"/>
+  <text x="40" y="48" class="title">Persistencia en Kotlin / Android</text>
+  <text x="40" y="72" class="sub">Selecciona almacenamiento local o remoto según el tipo de app y datos.</text>
+  <rect x="390" y="100" width="200" height="70" class="app"/>
+  <text x="438" y="132" class="t">App Kotlin/Android</text><text x="440" y="152" class="s">UI + lógica + datos</text>
+
+  <rect x="30" y="230" width="150" height="90" class="b"/><text x="60" y="258" class="t">DataStore</text><text x="52" y="280" class="s">clave-valor</text><text x="48" y="298" class="s">prefs modernas</text>
+  <rect x="195" y="230" width="150" height="90" class="b"/><text x="235" y="258" class="t">Archivos</text><text x="220" y="280" class="s">filesDir/cache</text><text x="232" y="298" class="s">JSON/texto</text>
+  <rect x="360" y="230" width="150" height="90" class="b"/><text x="410" y="258" class="t">Room</text><text x="392" y="280" class="s">SQLite local</text><text x="390" y="298" class="s">DAO + Entity</text>
+  <rect x="525" y="230" width="150" height="90" class="b"/><text x="560" y="258" class="t">SQLite</text><text x="548" y="280" class="s">OpenHelper</text><text x="545" y="298" class="s">fundamentos</text>
+  <rect x="690" y="230" width="130" height="90" class="b"/><text x="728" y="258" class="t">API</text><text x="715" y="280" class="s">Retrofit</text><text x="713" y="298" class="s">remoto</text>
+  <rect x="835" y="230" width="115" height="90" class="b"/><text x="855" y="258" class="t">SQL Server</text><text x="858" y="280" class="s">vía API</text><text x="852" y="298" class="s">producción</text>
+
+  <path d="M490,170 L105,230" class="arrow"/><path d="M490,170 L270,230" class="arrow"/><path d="M490,170 L435,230" class="arrow"/><path d="M490,170 L600,230" class="arrow"/><path d="M490,170 L755,230" class="arrow"/><path d="M490,170 L892,230" class="arrow"/>
+  <rect x="40" y="360" width="910" height="55" fill="#f5f3ff" stroke="#7c3aed" rx="10"/>
+  <text x="60" y="393" class="t">Buenas prácticas: </text><text x="200" y="393" class="s">IO en Dispatchers.IO · SQL parametrizado · migraciones Room · sin credenciales en app · validar datos</text>
+</svg>

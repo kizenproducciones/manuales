@@ -553,6 +553,14 @@ Referencia de cobertura (no copiada por daño de codificación previo):
 
 - `C:\desarrollo\SINTESIS\GIT\Manual_Git.md` (versión anterior, usada solo para verificar cobertura de temas).
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_git.svg" alt="Infografía de síntesis analítica: Git y Control de Versiones" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

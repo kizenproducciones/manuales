@@ -983,3 +983,11 @@ SimulaFin       = meses = piso(totalDisponible / totalEgresos)
 - En MediRegion existen variantes con cifras distintas (5 min/15 min, 50 %/37,5 %, fichas RF/RNF distintas): **citar siempre la variante**.  
 - CMMI aparece con escalas 1–5 y 0–5 según fuente; no mezclarlas sin aclaración.  
 - No se modificó `MANUAL_METODOLOGIAS.docx` ni otros manuales.
+
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_metodologias.svg" alt="Infografía de síntesis analítica: Metodologías de Desarrollo" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+

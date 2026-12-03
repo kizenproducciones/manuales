@@ -983,6 +983,14 @@ ssh user@host; scp file user@host:/path; rsync -avh src/ user@host:/dst/
 |---|---|---|
 | 1.0 | 2026-12-03 | Creación del manual completo de Linux basado en fuente institucional `ARCHIVOS-LAB\ESTUDIOS`, con normalización profesional, sanitización de datos sensibles y aportes técnicos complementarios. |
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_linux.svg" alt="Infografía de síntesis analítica: Linux" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Nota de mantenimiento y origen
 
 - **Origen de datos:** `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS`.

@@ -435,6 +435,10 @@ bool existe = lista.Any(p => p.Id == idNuevo);
 
 ## 11. Persistencia de datos en C#
 
+![Infografía: persistencia en C#](./img/infografia_persistencia_csharp.svg)
+
+*Infografía didáctica: opciones de persistencia en C# y buenas prácticas.*
+
 La **persistencia** es la capacidad de conservar datos más allá de la ejecución del programa. Sin persistencia, los objetos en memoria se pierden al cerrar la aplicación.
 
 ### 11.1 Mapa mental de persistencia
@@ -805,6 +809,14 @@ Esto permite cambiar la implementación (JSON -> SQLite -> API) sin reescribir l
 | Datos sensibles | Cifrado en reposo, secretos fuera del código |
 
 ---
+
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_csharp.svg" alt="Infografía de síntesis analítica: C# y Persistencia" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
 
 ## Control de cambios
 

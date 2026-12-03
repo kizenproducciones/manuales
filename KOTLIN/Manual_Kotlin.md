@@ -748,6 +748,10 @@ UI (Activity/Fragment)
 
 ## 12. Persistencia de datos en Kotlin
 
+![Infografía: persistencia en Kotlin](./img/infografia_persistencia_kotlin.svg)
+
+*Infografía didáctica: estrategias de persistencia en Kotlin/Android.*
+
 La **persistencia** permite conservar datos después de cerrar la app o el proceso. En Kotlin la estrategia depende del contexto: **Android** (local en dispositivo o API remota) o **Kotlin/JVM** (archivos, BD directa, servicios).
 
 ### 12.1 Mapa mental: elegir estrategia
@@ -1083,6 +1087,14 @@ db.insert("persona", null, values)
 ---
 
 *Manual regenerado a partir de los materiales TNT de la fuente indicada, usando el manual existente como referencia de cobertura. Para profundizar, revisar los proyectos y resúmenes dentro de la carpeta fuente.*
+
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_kotlin.svg" alt="Infografía de síntesis analítica: Kotlin / Android / Persistencia" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
 
 ## Control de cambios
 

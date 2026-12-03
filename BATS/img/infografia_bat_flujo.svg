@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" font-family="Arial, sans-serif">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#1f2937}
+      .sub{font-size:14px;fill:#4b5563}
+      .box{fill:#ffffff;stroke:#2563eb;stroke-width:2;rx:12;ry:12}
+      .box2{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:12;ry:12}
+      .boxg{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:12;ry:12}
+      .label{font-size:15px;fill:#111827;font-weight:700}
+      .text{font-size:13px;fill:#374151}
+      .arrow{stroke:#374151;stroke-width:2.5;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#374151"/></marker>
+  </defs>
+  <rect width="980" height="420" fill="#f8fafc"/>
+  <text x="40" y="48" class="title">BAT/CMD: ejecución y flujo</text>
+  <text x="40" y="72" class="sub">Los scripts .bat/.cmd se ejecutan en cmd.exe; PowerShell puede invocarlos, pero no cambia la sintaxis Batch.</text>
+
+  <rect x="40" y="110" width="250" height="90" class="box"/>
+  <text x="60" y="140" class="label">CMD</text>
+  <text x="60" y="164" class="text">script.bat</text>
+  <text x="60" y="184" class="text">call otro.bat</text>
+
+  <rect x="330" y="110" width="300" height="90" class="box2"/>
+  <text x="350" y="140" class="label">PowerShell</text>
+  <text x="350" y="164" class="text">.\script.bat</text>
+  <text x="350" y="184" class="text">cmd /c script.bat  |  cmd /k script.bat</text>
+
+  <rect x="670" y="110" width="270" height="90" class="boxg"/>
+  <text x="690" y="140" class="label">Resultado</text>
+  <text x="690" y="164" class="text">Ejecuta en cmd.exe</text>
+  <text x="690" y="184" class="text">Usa %VAR%, ERRORLEVEL, echo...</text>
+
+  <path d="M290,155 L330,155" class="arrow"/>
+  <path d="M630,155 L670,155" class="arrow"/>
+
+  <rect x="40" y="250" width="130" height="60" class="box"/><text x="72" y="286" class="label">Inicio</text>
+  <rect x="200" y="250" width="150" height="60" class="box"/><text x="230" y="278" class="label">Variables</text><text x="225" y="298" class="text">set /p, %VAR%</text>
+  <rect x="380" y="250" width="150" height="60" class="box"/><text x="414" y="278" class="label">Condición</text><text x="418" y="298" class="text">if / errorlevel</text>
+  <rect x="560" y="250" width="150" height="60" class="box"/><text x="590" y="278" class="label">Bucle/Acción</text><text x="600" y="298" class="text">for, call, goto</text>
+  <rect x="740" y="250" width="110" height="60" class="box"/><text x="773" y="278" class="label">Log</text><text x="770" y="298" class="text">&gt;&gt; archivo</text>
+  <rect x="880" y="250" width="60" height="60" class="boxg"/><text x="898" y="286" class="label">Fin</text>
+
+  <path d="M170,280 L200,280" class="arrow"/>
+  <path d="M350,280 L380,280" class="arrow"/>
+  <path d="M530,280 L560,280" class="arrow"/>
+  <path d="M710,280 L740,280" class="arrow"/>
+  <path d="M850,280 L880,280" class="arrow"/>
+  <path d="M635,310 C635,350 455,350 455,310" class="arrow"/>
+  <text x="500" y="360" class="text">repetir / volver al menú</text>
+</svg>

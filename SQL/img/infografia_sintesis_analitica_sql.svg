@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Infografía de síntesis analítica: SQL / Bases de Datos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/><stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1280" height="920" fill="url(#bg)"/>
+  <rect x="30" y="24" width="1220" height="90" rx="16" fill="#0b1220" stroke="#334155"/>
+  <text x="56" y="60" font-size="34" font-weight="700" fill="#f8fafc">Síntesis Analítica: SQL / Bases de Datos</text>
+  <text x="56" y="88" font-size="15" fill="#94a3b8">Contexto · Constantes · Variables · Relaciones · Funciones · Procesos · Resultados · Tests/Pruebas</text>
+
+  <g filter="url(#glow)">
+    <rect x="470" y="360" width="340" height="150" rx="20" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+  </g>
+  <text x="640" y="408" text-anchor="middle" font-size="24" font-weight="700" fill="#38bdf8">SQL / Bases de Datos</text>
+  <text x="640" y="436" text-anchor="middle" font-size="13" fill="#cbd5e1">Mapa integral del tema</text>
+  <text x="640" y="458" text-anchor="middle" font-size="12.5" fill="#94a3b8">Del contexto y las variables a los resultados verificables</text>
+
+  <line x1="320" y1="210" x2="470" y2="390" stroke="#475569" stroke-width="2"/>
+  <line x1="640" y1="290" x2="640" y2="360" stroke="#475569" stroke-width="2"/>
+  <line x1="960" y1="210" x2="810" y2="390" stroke="#475569" stroke-width="2"/>
+  <line x1="320" y1="450" x2="470" y2="440" stroke="#475569" stroke-width="2"/>
+  <line x1="960" y1="450" x2="810" y2="440" stroke="#475569" stroke-width="2"/>
+  <line x1="320" y1="690" x2="470" y2="490" stroke="#475569" stroke-width="2"/>
+  <line x1="640" y1="630" x2="640" y2="510" stroke="#475569" stroke-width="2"/>
+  <line x1="960" y1="690" x2="810" y2="490" stroke="#475569" stroke-width="2"/>
+
+  <rect x="40" y="140" width="280" height="190" rx="14" fill="#111827" stroke="#22d3ee" stroke-width="2"/>
+<rect x="40" y="140" width="280" height="40" rx="14" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="56" y="166" font-size="16" font-weight="700" fill="#22d3ee">Contexto</text>
+<circle cx="60" cy="197" r="3.5" fill="#22d3ee"/>
+<text x="72" y="202" font-size="12.5" fill="#e5e7eb">Aplicación y datos</text>
+<circle cx="60" cy="220" r="3.5" fill="#22d3ee"/>
+<text x="72" y="225" font-size="12.5" fill="#e5e7eb">Modelo relacional</text>
+<circle cx="60" cy="243" r="3.5" fill="#22d3ee"/>
+<text x="72" y="248" font-size="12.5" fill="#e5e7eb">Usuarios y transacciones</text>
+  <rect x="500" y="140" width="280" height="190" rx="14" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+<rect x="500" y="140" width="280" height="40" rx="14" fill="#a78bfa" fill-opacity="0.22" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="516" y="166" font-size="16" font-weight="700" fill="#a78bfa">Constantes</text>
+<circle cx="520" cy="197" r="3.5" fill="#a78bfa"/>
+<text x="532" y="202" font-size="12.5" fill="#e5e7eb">Esquema</text>
+<circle cx="520" cy="220" r="3.5" fill="#a78bfa"/>
+<text x="532" y="225" font-size="12.5" fill="#e5e7eb">Claves/constraints</text>
+<circle cx="520" cy="243" r="3.5" fill="#a78bfa"/>
+<text x="532" y="248" font-size="12.5" fill="#e5e7eb">Tipos de datos</text>
+  <rect x="960" y="140" width="280" height="190" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="2"/>
+<rect x="960" y="140" width="280" height="40" rx="14" fill="#fbbf24" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="976" y="166" font-size="16" font-weight="700" fill="#fbbf24">Variables</text>
+<circle cx="980" cy="197" r="3.5" fill="#fbbf24"/>
+<text x="992" y="202" font-size="12.5" fill="#e5e7eb">Registros</text>
+<circle cx="980" cy="220" r="3.5" fill="#fbbf24"/>
+<text x="992" y="225" font-size="12.5" fill="#e5e7eb">Filtros/consultas</text>
+<circle cx="980" cy="243" r="3.5" fill="#fbbf24"/>
+<text x="992" y="248" font-size="12.5" fill="#e5e7eb">Estado transaccional</text>
+  <rect x="40" y="350" width="280" height="190" rx="14" fill="#111827" stroke="#60a5fa" stroke-width="2"/>
+<rect x="40" y="350" width="280" height="40" rx="14" fill="#60a5fa" fill-opacity="0.22" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="56" y="376" font-size="16" font-weight="700" fill="#60a5fa">Relaciones</text>
+<circle cx="60" cy="407" r="3.5" fill="#60a5fa"/>
+<text x="72" y="412" font-size="12.5" fill="#e5e7eb">Tabla ↔ tabla</text>
+<circle cx="60" cy="430" r="3.5" fill="#60a5fa"/>
+<text x="72" y="435" font-size="12.5" fill="#e5e7eb">PK ↔ FK</text>
+<circle cx="60" cy="453" r="3.5" fill="#60a5fa"/>
+<text x="72" y="458" font-size="12.5" fill="#e5e7eb">Consulta ↔ resultado</text>
+  <rect x="960" y="350" width="280" height="190" rx="14" fill="#111827" stroke="#34d399" stroke-width="2"/>
+<rect x="960" y="350" width="280" height="40" rx="14" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="1.5"/>
+<text x="976" y="376" font-size="16" font-weight="700" fill="#34d399">Funciones</text>
+<circle cx="980" cy="407" r="3.5" fill="#34d399"/>
+<text x="992" y="412" font-size="12.5" fill="#e5e7eb">Definir</text>
+<circle cx="980" cy="430" r="3.5" fill="#34d399"/>
+<text x="992" y="435" font-size="12.5" fill="#e5e7eb">Consultar</text>
+<circle cx="980" cy="453" r="3.5" fill="#34d399"/>
+<text x="992" y="458" font-size="12.5" fill="#e5e7eb">Modificar</text>
+<circle cx="980" cy="476" r="3.5" fill="#34d399"/>
+<text x="992" y="481" font-size="12.5" fill="#e5e7eb">Controlar acceso</text>
+  <rect x="40" y="560" width="280" height="190" rx="14" fill="#111827" stroke="#fb7185" stroke-width="2"/>
+<rect x="40" y="560" width="280" height="40" rx="14" fill="#fb7185" fill-opacity="0.22" stroke="#fb7185" stroke-width="1.5"/>
+<text x="56" y="586" font-size="16" font-weight="700" fill="#fb7185">Procesos</text>
+<circle cx="60" cy="617" r="3.5" fill="#fb7185"/>
+<text x="72" y="622" font-size="12.5" fill="#e5e7eb">Modelar</text>
+<circle cx="60" cy="640" r="3.5" fill="#fb7185"/>
+<text x="72" y="645" font-size="12.5" fill="#e5e7eb">Crear</text>
+<circle cx="60" cy="663" r="3.5" fill="#fb7185"/>
+<text x="72" y="668" font-size="12.5" fill="#e5e7eb">Consultar</text>
+<circle cx="60" cy="686" r="3.5" fill="#fb7185"/>
+<text x="72" y="691" font-size="12.5" fill="#e5e7eb">Ajustar</text>
+  <rect x="500" y="560" width="280" height="190" rx="14" fill="#111827" stroke="#4ade80" stroke-width="2"/>
+<rect x="500" y="560" width="280" height="40" rx="14" fill="#4ade80" fill-opacity="0.22" stroke="#4ade80" stroke-width="1.5"/>
+<text x="516" y="586" font-size="16" font-weight="700" fill="#4ade80">Resultados</text>
+<circle cx="520" cy="617" r="3.5" fill="#4ade80"/>
+<text x="532" y="622" font-size="12.5" fill="#e5e7eb">Datos íntegros</text>
+<circle cx="520" cy="640" r="3.5" fill="#4ade80"/>
+<text x="532" y="645" font-size="12.5" fill="#e5e7eb">Consultas confiables</text>
+<circle cx="520" cy="663" r="3.5" fill="#4ade80"/>
+<text x="532" y="668" font-size="12.5" fill="#e5e7eb">Base para apps</text>
+  <rect x="960" y="560" width="280" height="190" rx="14" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+<rect x="960" y="560" width="280" height="40" rx="14" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="976" y="586" font-size="16" font-weight="700" fill="#f59e0b">Tests / Pruebas</text>
+<circle cx="980" cy="617" r="3.5" fill="#f59e0b"/>
+<text x="992" y="622" font-size="12.5" fill="#e5e7eb">Consultas de validación</text>
+<circle cx="980" cy="640" r="3.5" fill="#f59e0b"/>
+<text x="992" y="645" font-size="12.5" fill="#e5e7eb">Pruebas de constraints</text>
+<circle cx="980" cy="663" r="3.5" fill="#f59e0b"/>
+<text x="992" y="668" font-size="12.5" fill="#e5e7eb">Pruebas de transacción</text>
+
+  <rect x="40" y="780" width="1200" height="110" rx="14" fill="#0b1220" stroke="#334155"/>
+  <text x="60" y="812" font-size="16" font-weight="700" fill="#e2e8f0">Lectura rápida</text>
+  <text x="60" y="838" font-size="13" fill="#cbd5e1">• Contexto: dónde aplica. • Constantes: lo que se mantiene. • Variables: lo que cambia. • Relaciones: cómo se conecta.</text>
+  <text x="60" y="862" font-size="13" fill="#cbd5e1">• Funciones: qué hace. • Procesos: cómo se ejecuta. • Resultados: qué produce. • Tests/Pruebas: cómo se valida.</text>
+</svg>

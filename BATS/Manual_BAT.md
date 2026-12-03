@@ -46,6 +46,10 @@
 
 ## 1. Qué es BAT/CMD y cómo se ejecuta
 
+![Infografía: ejecución y flujo BAT/CMD](./img/infografia_bat_flujo.svg)
+
+*Infografía didáctica: ejecución de BAT en CMD/PowerShell y flujo básico de un script.*
+
 ### 1.1 Definición
 
 - **CMD (`cmd.exe`)**: intérprete de comandos tradicional de Windows.
@@ -849,6 +853,14 @@ powershell -NoProfile -Command "Get-Date"
 | Versión | Fecha | Descripción |
 |---|---|---|
 | 1.0 | 2026-12-03 | Creación del manual completo de BAT/CMD ejecutable desde PowerShell, con paso a paso, archivos/carpetas, red local/Internet, avanzado factible, integración PowerShell y equivalentes Python. Basado en fuente institucional y patrones locales, con sanitización de datos sensibles. |
+
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_bat.svg" alt="Infografía de síntesis analítica: BAT / CMD / PowerShell" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
 
 ## Nota de mantenimiento y origen
 

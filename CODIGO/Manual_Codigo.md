@@ -546,6 +546,14 @@ Los *code smells* son señales de que el diseño puede estar deteriorándose. No
 
 ---
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_codigo.svg" alt="Infografía de síntesis analítica: Buenas Prácticas de Código" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

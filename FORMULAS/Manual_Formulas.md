@@ -513,6 +513,14 @@ Cramer:         xi = det(Ai) / det(A),  det(A) != 0
 
 ---
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_formulas.svg" alt="Infografía de síntesis analítica: Fórmulas Técnicas" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

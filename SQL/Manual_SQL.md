@@ -1354,6 +1354,14 @@ ROLLBACK TO p1;
 
 ---
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_sql.svg" alt="Infografía de síntesis analítica: SQL / Bases de Datos" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

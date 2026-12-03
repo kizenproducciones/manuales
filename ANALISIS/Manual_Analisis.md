@@ -471,3 +471,10 @@ Fuente (entrevista/JAD/documento/proceso)
 - [ ] El MER/ER define entidades, PK/FK, cardinalidades y reglas.
 - [ ] Existe trazabilidad desde fuente hasta validación.
 - [ ] Se validó el resultado con usuarios clave.
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_analisis.svg" alt="Infografía de síntesis analítica: Análisis de Sistemas" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+

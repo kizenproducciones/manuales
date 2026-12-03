@@ -404,6 +404,14 @@ Enlace a Windows / Smart View / Samsung Flow: conexión con PC/TV/dispositivos c
 
 *Síntesis didáctica elaborada a partir de la Guía de Usuario oficial de Samsung Galaxy Tab S6 Lite (SM-P620 / SM-P625, Rev.1.1, español) disponible en `C:\desarrollo\SINTESIS\TABLET`.*
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_tablet.svg" alt="Infografía de síntesis analítica: Uso de Tablet" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

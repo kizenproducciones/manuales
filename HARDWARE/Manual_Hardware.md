@@ -695,6 +695,14 @@ El **gabinete** aloja y protege componentes, facilita el montaje y organiza el f
 
 ---
 
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_hardware.svg" alt="Infografía de síntesis analítica: Hardware" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
+
 ## Control de cambios
 
 | Versión | Fecha | Descripción |

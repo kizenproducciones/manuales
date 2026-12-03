@@ -998,6 +998,10 @@ En entornos reales, no hardcodear credenciales; usar variables de entorno o arch
 
 ## 15. Persistencia de datos en Python
 
+![Infografía: persistencia en Python](./img/infografia_persistencia_python.svg)
+
+*Infografía didáctica: opciones de persistencia en Python y criterios de selección.*
+
 La **persistencia** permite conservar datos cuando el programa termina: archivos, formatos estructurados o bases de datos.
 
 ### 15.1 Mapa mental
@@ -1340,6 +1344,14 @@ def suma(a, b):
 - Los PDFs (`Semana_07Caracteristicas_de_Python.pdf`, guías/evaluaciones) no se transcribieron íntegramente; se usaron como contexto de cobertura cuando aplicó.
 
 ---
+
+
+## Infografía de síntesis analítica
+
+<p align="center"><img src="./img/infografia_sintesis_analitica_python.svg" alt="Infografía de síntesis analítica: Python y Persistencia" width="100%" /></p>
+
+*Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
+
 
 ## Control de cambios
 
