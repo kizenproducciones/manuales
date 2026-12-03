@@ -65,5 +65,3 @@ Todos los manuales deben cumplir, como mínimo, con:
 5. Registrar fecha de actualización y cambios relevantes en el manual.
 
 ## Nota
-
-Las carpetas `BATS/` y `LINUX/` se mantienen en la estructura para completar la cobertura temática. Su contenido será incorporado cuando se consolide el material fuente correspondiente.
