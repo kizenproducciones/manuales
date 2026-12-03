@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="420" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Mapa de fórmulas: de lo básico a lo aplicado</text>
+<text x="40" y="70" font-size="14" fill="#475569">Las fórmulas se entienden mejor cuando se conectan: aritmética → álgebra → geometría → funciones → aplicación.</text>
+<rect x="40" y="110" width="190" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="135" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Aritmética</text><text x="135" y="168" text-anchor="middle" font-size="12" fill="#475569">+ - × ÷, %, fracciones</text>
+<rect x="260" y="110" width="190" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="355" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Álgebra</text><text x="355" y="168" text-anchor="middle" font-size="12" fill="#475569">ecuaciones, potencias</text>
+<rect x="480" y="110" width="190" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="575" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Geometría</text><text x="575" y="168" text-anchor="middle" font-size="12" fill="#475569">áreas, volúmenes</text>
+<rect x="700" y="110" width="190" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="795" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Funciones</text><text x="795" y="168" text-anchor="middle" font-size="12" fill="#475569">lineal, cuadrática, exp</text>
+<rect x="920" y="110" width="140" height="90" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/><text x="990" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Aplicación</text><text x="990" y="168" text-anchor="middle" font-size="12" fill="#475569">problemas reales</text>
+<path d="M230,155 L260,155 M450,155 L480,155 M670,155 L700,155 M890,155 L920,155" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#m)"/>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect x="40" y="240" width="1020" height="140" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<text x="60" y="268" font-size="14" font-weight="700" fill="#1e293b">Cómo usar fórmulas correctamente</text>
+<text x="60" y="294" font-size="12" fill="#475569">1) Identifica variables y unidades.  2) Elige la fórmula adecuada.  3) Sustituye con cuidado.  4) Verifica el resultado y las unidades.</text>
+<text x="60" y="320" font-size="12" fill="#475569"><tspan font-weight="700">Error común:</tspan> aplicar una fórmula sin validar unidades o condiciones (ej. dividir por cero, área con unidades mezcladas).</text>
+<text x="60" y="346" font-size="12" fill="#475569"><tspan font-weight="700">Tip:</tspan> una fórmula es una relación; entender su origen ayuda más que memorizarla aislada.</text>
+</svg>

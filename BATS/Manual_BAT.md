@@ -1,9 +1,9 @@
-# Manual Completo de Comandos BAT Ejecutables con PowerShell
+﻿# Manual Completo de Comandos BAT Ejecutables con PowerShell
 
 > **Descripción:** Guía profesional y paso a paso para aprender Batch (`.bat` / `.cmd`) en Windows, ejecutarlo desde CMD y PowerShell, automatizar manejo de archivos/carpetas, diagnosticar red local e Internet, y aplicar técnicas avanzadas factibles con equivalentes en Python.
 
 > **Metadatos**
-> - **Versión:** 1.0
+> - **Versión:** 1.1
 > - **Fecha:** 2026-12-03
 > - **Estado:** Vigente
 > - **Origen de datos:** `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS`
@@ -71,6 +71,16 @@
 - `.bat` / `.cmd`: scripts de CMD.
 - Guardar preferentemente en **UTF-8** o ANSI según necesidad; para consola Windows moderna, `chcp 65001 >nul` ayuda con UTF-8.
 - Evitar caracteres especiales en nombres de archivos al comenzar.
+
+### 1.4 Caso guía del manual
+
+A lo largo del manual, piensa en un caso práctico: **script de respaldo y diagnóstico**. Este script típico debe:
+
+- Definir rutas con `%~dp0` o variables claras.
+- Validar existencia de carpetas/archivos antes de copiar o borrar.
+- Capturar evidencia de red con `ipconfig`, `ping`, `nslookup`.
+- Guardar un log con timestamp.
+- Delegar a PowerShell/Python cuando necesite JSON, HTTP avanzado o lógica compleja.
 
 ---
 
@@ -220,6 +230,14 @@ set /?
 
 ## 5. Variables, entrada y entorno
 
+![Variables y expansión en BAT](./img/variables_expansion.svg)
+
+*Cómo leer el diagrama: compara la asignación normal, el problema de expansión en bloques y la solución con `EnableDelayedExpansion`/`!VAR!`.*
+
+- **Para qué sirve:** entender cómo BAT almacena y expande valores.
+- **Cuándo usarlo:** al escribir scripts con entrada, bucles, contadores o argumentos.
+- **Error común:** usar `%VAR%` dentro de un `for` o bloque y esperar que cambie; se debe usar `!VAR!`.
+
 ### 5.1 Variables normales
 
 ```bat
@@ -283,6 +301,14 @@ Ejemplo: [`ejemplos/02_variables.bat`](./ejemplos/02_variables.bat).
 ---
 
 ## 6. Condicionales y control de flujo
+
+![Control de flujo en BAT](./img/control_flujo.svg)
+
+*Cómo leer el diagrama: elige IF/ELSE para condiciones, ERRORLEVEL para resultado de comandos, CALL para reutilizar lógica y GOTO solo para menús simples controlados.*
+
+- **Para qué sirve:** tomar decisiones y controlar el recorrido del script.
+- **Cuándo usarlo:** en validaciones, menús, manejo de errores y flujos de automatización.
+- **Error común:** confundir `if errorlevel 1` (>=1) con igualdad exacta, o crear menús con GOTO sin validación.
 
 ### 6.1 IF básico
 
@@ -398,6 +424,14 @@ echo Host: %HOST%
 
 ## 8. Manejo de archivos
 
+![Operaciones seguras de archivos y carpetas en BAT](./img/archivos_carpetas_seguridad.svg)
+
+*Cómo leer el diagrama: verde/azul = operaciones comunes; naranja = precaución; rojo = destructivo. Valida rutas y prueba en `%TEMP%` antes de ejecutar borrados.*
+
+- **Para qué sirve:** elegir el comando correcto para crear, copiar, mover o eliminar.
+- **Cuándo usarlo:** en scripts de respaldo, organización de carpetas y limpieza.
+- **Error común:** ejecutar `del`/`rmdir /S /Q` sin validar variables/rutas; puede borrar datos irrecuperables.
+
 ### 8.1 Operaciones básicas
 
 | Tarea | Comando | Nota |
@@ -484,6 +518,14 @@ icacls carpeta          REM ver ACL (avanzado)
 ---
 
 ## 10. Red local: diagnóstico y conectividad
+
+![Flujo de diagnóstico de red en BAT](./img/diagnostico_red_flujo.svg)
+
+*Cómo leer el diagrama: diagnostica de lo cercano a lo lejano. Si falla un paso, revisa esa capa antes de avanzar a Internet o HTTP.*
+
+- **Para qué sirve:** aislar fallas de red local, DNS, Internet o servicio.
+- **Cuándo usarlo:** ante “no hay internet”, “no abre la web” o fallas de conectividad.
+- **Error común:** probar solo `ping google.com`; hay que separar IP, DNS, gateway y HTTP.
 
 ### 10.1 Comandos esenciales
 
@@ -679,6 +721,14 @@ Este patrón está presente en los ejemplos de REDES y en scripts de laboratorio
 
 ## 13. Integración con PowerShell
 
+![Interoperabilidad BAT, PowerShell y Python](./img/bat_ps_python_interop.svg)
+
+*Cómo leer el diagrama: compara fortalezas de cada herramienta y cómo llamarse entre sí. BAT orquesta, PowerShell administra Windows, Python resuelve lógica compleja.*
+
+- **Para qué sirve:** decidir cuándo quedarse en BAT y cuándo delegar.
+- **Cuándo usarlo:** al necesitar JSON, APIs, objetos Windows, parsing o lógica avanzada.
+- **Error común:** forzar BAT para tareas complejas en lugar de delegar a PowerShell/Python.
+
 ### 13.1 Llamar PowerShell desde BAT
 
 ```bat
@@ -853,11 +903,12 @@ powershell -NoProfile -Command "Get-Date"
 | Versión | Fecha | Descripción |
 |---|---|---|
 | 1.0 | 2026-12-03 | Creación del manual completo de BAT/CMD ejecutable desde PowerShell, con paso a paso, archivos/carpetas, red local/Internet, avanzado factible, integración PowerShell y equivalentes Python. Basado en fuente institucional y patrones locales, con sanitización de datos sensibles. |
+| 1.1 | 2026-12-03 | Mejora didáctica: se agregaron 5 diagramas SVG de apoyo (variables/expansión, control de flujo, archivos/carpetas seguras, diagnóstico de red, interoperabilidad BAT/PowerShell/Python), bloques “Para qué sirve/Cuándo usar/Error común”, y se normalizó la infografía final a imagen Markdown. |
 
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_bat.svg" alt="Infografía de síntesis analítica: BAT / CMD / PowerShell" width="100%" /></p>
+![Infografía de síntesis analítica: BAT / CMD / PowerShell](./img/infografia_sintesis_analitica_bat.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 

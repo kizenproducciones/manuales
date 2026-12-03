@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Proceso As-Is vs To-Be">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .ph{font-size:15px;font-weight:700}
+      .box{fill:#ffffff;stroke:#64748b;stroke-width:1.8}
+      .boxb{fill:#eff6ff;stroke:#2563eb;stroke-width:1.8}
+      .boxg{fill:#ecfdf5;stroke:#059669;stroke-width:1.8}
+      .txt{font-size:12px;fill:#334155}
+      .small{font-size:11px;fill:#475569}
+      .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="520" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Proceso de negocio: As-Is vs To-Be</text>
+  <text x="40" y="70" class="sub">Caso guía: gestión de solicitudes. El análisis compara el estado actual con la mejora propuesta antes de diseñar el sistema.</text>
+
+  <!-- AS IS -->
+  <rect x="40" y="100" width="500" height="360" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="40" y="100" width="500" height="40" rx="14" fill="#fee2e2"/>
+  <text x="60" y="126" class="ph" fill="#991b1b">As-Is (estado actual)</text>
+  <text x="360" y="126" class="small" fill="#991b1b">Manual / disperso</text>
+
+  <rect x="70" y="160" width="180" height="48" rx="10" class="box"/><text x="160" y="182" text-anchor="middle" class="txt">Usuario envía correo</text><text x="160" y="197" text-anchor="middle" class="small">sin formato estándar</text>
+  <rect x="310" y="160" width="190" height="48" rx="10" class="box"/><text x="405" y="182" text-anchor="middle" class="txt">Técnico revisa bandeja</text><text x="405" y="197" text-anchor="middle" class="small">puede pasar por alto</text>
+  <rect x="70" y="245" width="180" height="48" rx="10" class="box"/><text x="160" y="267" text-anchor="middle" class="txt">Registro en planilla</text><text x="160" y="282" text-anchor="middle" class="small">duplicados/errores</text>
+  <rect x="310" y="245" width="190" height="48" rx="10" class="box"/><text x="405" y="267" text-anchor="middle" class="txt">Seguimiento manual</text><text x="405" y="282" text-anchor="middle" class="small">sin SLA visible</text>
+  <rect x="190" y="330" width="190" height="48" rx="10" class="box"/><text x="285" y="352" text-anchor="middle" class="txt">Cierre por correo</text><text x="285" y="367" text-anchor="middle" class="small">sin evidencia centralizada</text>
+
+  <path d="M250,184 L310,184" class="arr"/>
+  <path d="M405,208 L405,225 L160,225 L160,245" class="arr"/>
+  <path d="M250,269 L310,269" class="arr"/>
+  <path d="M405,293 L405,310 L285,310 L285,330" class="arr"/>
+
+  <text x="70" y="415" class="small" fill="#991b1b">Dolores: poca trazabilidad, demoras, datos inconsistentes.</text>
+
+  <!-- TO BE -->
+  <rect x="560" y="100" width="500" height="360" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="560" y="100" width="500" height="40" rx="14" fill="#dcfce7"/>
+  <text x="580" y="126" class="ph" fill="#166534">To-Be (propuesto)</text>
+  <text x="860" y="126" class="small" fill="#166534">Sistema / trazable</text>
+
+  <rect x="590" y="160" width="180" height="48" rx="10" class="boxb"/><text x="680" y="182" text-anchor="middle" class="txt">Registrar solicitud web</text><text x="680" y="197" text-anchor="middle" class="small">formulario validado</text>
+  <rect x="830" y="160" width="190" height="48" rx="10" class="boxb"/><text x="925" y="182" text-anchor="middle" class="txt">Asignación automática</text><text x="925" y="197" text-anchor="middle" class="small">según categoría/SLA</text>
+  <rect x="590" y="245" width="180" height="48" rx="10" class="boxb"/><text x="680" y="267" text-anchor="middle" class="txt">Seguimiento por estados</text><text x="680" y="282" text-anchor="middle" class="small">notificaciones</text>
+  <rect x="830" y="245" width="190" height="48" rx="10" class="boxb"/><text x="925" y="267" text-anchor="middle" class="txt">Registro centralizado</text><text x="925" y="282" text-anchor="middle" class="small">bitácora/auditoría</text>
+  <rect x="710" y="330" width="190" height="48" rx="10" class="boxg"/><text x="805" y="352" text-anchor="middle" class="txt">Cierre con evidencia</text><text x="805" y="367" text-anchor="middle" class="small">métricas y trazabilidad</text>
+
+  <path d="M770,184 L830,184" class="arr"/>
+  <path d="M925,208 L925,225 L680,225 L680,245" class="arr"/>
+  <path d="M770,269 L830,269" class="arr"/>
+  <path d="M925,293 L925,310 L805,310 L805,330" class="arr"/>
+
+  <text x="590" y="415" class="small" fill="#166534">Mejoras: trazabilidad, control de SLA, datos confiables.</text>
+</svg>

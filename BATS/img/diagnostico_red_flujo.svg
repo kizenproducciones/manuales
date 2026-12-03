@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Flujo de diagnóstico de red en BAT">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+      .box{fill:#fff;stroke:#2563eb;stroke-width:1.8}.ok{fill:#ecfdf5;stroke:#059669;stroke-width:1.8}
+      .bad{fill:#fef2f2;stroke:#dc2626;stroke-width:1.8}.d{fill:#fff7ed;stroke:#d97706;stroke-width:1.8}
+      .lbl{font-size:13px;font-weight:700;fill:#1e293b}.txt{font-size:11.5px;fill:#475569}
+      .code{font-size:11px;font-family:Consolas,monospace;fill:#0f172a}
+      .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="430" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Flujo de diagnóstico de red (local e Internet)</text>
+  <text x="40" y="70" class="sub">Diagnostica de lo cercano a lo lejano: configuración local → gateway → DNS/IP externa → servicio HTTP.</text>
+
+  <rect x="40" y="120" width="145" height="70" rx="10" class="box"/>
+  <text x="112" y="147" text-anchor="middle" class="lbl">1. Config IP</text>
+  <text x="112" y="168" text-anchor="middle" class="code">ipconfig /all</text>
+
+  <rect x="220" y="120" width="145" height="70" rx="10" class="box"/>
+  <text x="292" y="147" text-anchor="middle" class="lbl">2. Gateway</text>
+  <text x="292" y="168" text-anchor="middle" class="code">ping gateway</text>
+
+  <rect x="400" y="120" width="145" height="70" rx="10" class="box"/>
+  <text x="472" y="147" text-anchor="middle" class="lbl">3. DNS</text>
+  <text x="472" y="168" text-anchor="middle" class="code">nslookup</text>
+
+  <rect x="580" y="120" width="145" height="70" rx="10" class="box"/>
+  <text x="652" y="147" text-anchor="middle" class="lbl">4. Internet IP</text>
+  <text x="652" y="168" text-anchor="middle" class="code">ping 8.8.8.8</text>
+
+  <rect x="760" y="120" width="145" height="70" rx="10" class="box"/>
+  <text x="832" y="147" text-anchor="middle" class="lbl">5. HTTP/Web</text>
+  <text x="832" y="168" text-anchor="middle" class="code">Invoke-WebRequest</text>
+
+  <rect x="940" y="120" width="120" height="70" rx="10" class="ok"/>
+  <text x="1000" y="152" text-anchor="middle" class="lbl">Servicio OK</text>
+  <text x="1000" y="172" text-anchor="middle" class="txt">o aislar app</text>
+
+  <path d="M185,155 L220,155" class="arr"/><path d="M365,155 L400,155" class="arr"/><path d="M545,155 L580,155" class="arr"/><path d="M725,155 L760,155" class="arr"/><path d="M905,155 L940,155" class="arr"/>
+
+  <rect x="40" y="230" width="145" height="55" rx="8" class="bad"/><text x="112" y="253" text-anchor="middle" class="txt">Sin IP/gateway</text><text x="112" y="270" text-anchor="middle" class="txt">revisar adaptador/DHCP</text>
+  <rect x="220" y="230" width="145" height="55" rx="8" class="bad"/><text x="292" y="253" text-anchor="middle" class="txt">Falla LAN/gateway</text><text x="292" y="270" text-anchor="middle" class="txt">cable/Wi-Fi/router</text>
+  <rect x="400" y="230" width="145" height="55" rx="8" class="bad"/><text x="472" y="253" text-anchor="middle" class="txt">Falla DNS</text><text x="472" y="270" text-anchor="middle" class="txt">revisar DNS/resolver</text>
+  <rect x="580" y="230" width="145" height="55" rx="8" class="bad"/><text x="652" y="253" text-anchor="middle" class="txt">Sin salida Internet</text><text x="652" y="270" text-anchor="middle" class="txt">ISP/ruta/firewall</text>
+  <rect x="760" y="230" width="145" height="55" rx="8" class="bad"/><text x="832" y="253" text-anchor="middle" class="txt">Falla HTTP/puerto</text><text x="832" y="270" text-anchor="middle" class="txt">proxy/firewall/app</text>
+
+  <path d="M112,190 L112,230" class="arr"/><path d="M292,190 L292,230" class="arr"/><path d="M472,190 L472,230" class="arr"/><path d="M652,190 L652,230" class="arr"/><path d="M832,190 L832,230" class="arr"/>
+  <text x="122" y="214" class="txt">falla</text><text x="302" y="214" class="txt">falla</text><text x="482" y="214" class="txt">falla</text><text x="662" y="214" class="txt">falla</text><text x="842" y="214" class="txt">falla</text>
+
+  <rect x="40" y="320" width="1020" height="80" rx="10" fill="#fff" stroke="#cbd5e1"/>
+  <text x="60" y="346" class="lbl">Comandos de apoyo en BAT</text>
+  <text x="60" y="370" class="code">ipconfig /all  |  route print  |  arp -a  |  ping -n 2 IP  |  nslookup dominio  |  tracert dominio  |  netstat -ano</text>
+  <text x="60" y="392" class="txt"><tspan font-weight="700">Tip:</tspan> guarda evidencia con <tspan class="code">&gt;&gt; "%LOG%" 2&gt;&amp;1</tspan> y agrega timestamp/usuario/equipo al reporte.</text>
+</svg>

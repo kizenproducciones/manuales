@@ -1,4 +1,4 @@
-# Manual Web — Síntesis Didáctica y Práctica
+﻿# Manual Web — Síntesis Didáctica y Práctica
 
 Manual de referencia para comprender y construir aplicaciones web, desde la interfaz (HTML, CSS y JavaScript) hasta la lógica de servidor con patrón MVC en ASP.NET.
 
@@ -6,7 +6,7 @@ Manual de referencia para comprender y construir aplicaciones web, desde la inte
 
 | Campo | Valor |
 |---|---|
-| **Versión** | 1.0 |
+| **Versión** | 1.1 |
 | **Fecha** | 2026-12-03 |
 | **Estado** | Vigente |
 | **Origen de datos** | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -39,6 +39,14 @@ Manual de referencia para comprender y construir aplicaciones web, desde la inte
 ---
 
 ## 1. Fundamentos web
+
+![Flujo básico de una aplicación web](./img/flujo_web.svg)
+
+*Cómo leer el diagrama: el cliente hace una petición HTTP; el servidor procesa y devuelve una respuesta que el navegador renderiza.*
+
+- **Para qué sirve:** entender la base cliente-servidor de la web.
+- **Cuándo usarlo:** al iniciar en HTML/CSS/JS o backend web.
+- **Error común:** confundir front-end, back-end y protocolo HTTP.
 
 | Capa | Tecnología | Rol |
 |---|---|---|
@@ -269,6 +277,14 @@ HTTP es sin estado; el estado se maneja con sesión, cookies, tokens, BD.
 ---
 
 ## 6. ASP.NET MVC: Modelo, Vista, Controlador
+
+![Patrón MVC en aplicaciones web](./img/mvc_web.svg)
+
+*Cómo leer el diagrama: el controlador coordina; el modelo gestiona datos; la vista presenta la interfaz.*
+
+- **Para qué sirve:** separar responsabilidades en aplicaciones web.
+- **Cuándo usarlo:** al diseñar apps con ASP.NET MVC u otros frameworks MVC.
+- **Error común:** poner lógica de negocio en la vista o acceso a datos directo en la UI.
 
 > **Figura 4:** Arquitectura MVC (Modelo-Vista-Controlador) para aplicaciones web.
 >
@@ -576,7 +592,7 @@ CRUD: Create/Read/Update/Delete con validación, PRG y seguridad.
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_web.svg" alt="Infografía de síntesis analítica: Desarrollo Web" width="100%" /></p>
+![Infografía de síntesis analítica: Desarrollo Web](./img/infografia_sintesis_analitica_web.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -585,6 +601,7 @@ CRUD: Create/Read/Update/Delete con validación, PRG y seguridad.
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de flujo web y patrón MVC, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen

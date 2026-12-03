@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Puente de MER a modelo relacional">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .ent{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+      .rel{fill:#fff7ed;stroke:#d97706;stroke-width:2}
+      .tbl{fill:#ffffff;stroke:#059669;stroke-width:2}
+      .th{fill:#ecfdf5}
+      .lbl{font-size:14px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12px;fill:#334155}
+      .small{font-size:11.5px;fill:#475569}
+      .arr{stroke:#334155;stroke-width:2.2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="500" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Puente: MER → modelo relacional</text>
+  <text x="40" y="70" class="sub">El modelo conceptual (MER) se transforma en tablas con claves primarias/foráneas. Las relaciones N:M requieren tabla asociativa.</text>
+
+  <text x="150" y="110" class="lbl" fill="#2563eb">MER (conceptual)</text>
+  <rect x="60" y="130" width="150" height="70" rx="8" class="ent"/><text x="135" y="160" text-anchor="middle" class="lbl">USUARIO</text><text x="135" y="180" text-anchor="middle" class="small">id (PK), nombre</text>
+  <rect x="280" y="140" width="110" height="50" rx="25" class="rel"/><text x="335" y="170" text-anchor="middle" class="lbl">posee</text>
+  <rect x="450" y="130" width="150" height="70" rx="8" class="ent"/><text x="525" y="160" text-anchor="middle" class="lbl">BITÁCORA</text><text x="525" y="180" text-anchor="middle" class="small">id (PK), nombre</text>
+  <line x1="210" y1="165" x2="280" y2="165" stroke="#334155" stroke-width="2"/>
+  <line x1="390" y1="165" x2="450" y2="165" stroke="#334155" stroke-width="2"/>
+  <text x="235" y="155" class="small">1</text><text x="415" y="155" class="small">N</text>
+
+  <rect x="255" y="250" width="150" height="70" rx="8" class="ent"/><text x="330" y="280" text-anchor="middle" class="lbl">REGISTRO</text><text x="330" y="300" text-anchor="middle" class="small">id (PK), detalle</text>
+  <rect x="475" y="260" width="110" height="50" rx="25" class="rel"/><text x="530" y="290" text-anchor="middle" class="lbl">contiene</text>
+  <text x="430" y="240" class="small">N</text><text x="560" y="240" class="small">M</text>
+  <line x1="525" y1="200" x2="525" y2="260" stroke="#334155" stroke-width="2"/>
+  <line x1="405" y1="285" x2="475" y2="285" stroke="#334155" stroke-width="2"/>
+
+  <path d="M620,230 L690,230" class="arr"/>
+  <text x="638" y="220" class="small">transforma</text>
+
+  <text x="800" y="110" class="lbl" fill="#059669">Relacional (tablas)</text>
+  <rect x="700" y="130" width="170" height="95" rx="6" class="tbl"/>
+  <rect x="700" y="130" width="170" height="28" rx="6" class="th"/><text x="785" y="149" text-anchor="middle" class="lbl" font-size="13">Usuario</text>
+  <text x="715" y="175" class="txt">id_usuario PK</text><text x="715" y="193" class="txt">nombre</text><text x="715" y="211" class="txt">...</text>
+
+  <rect x="900" y="130" width="170" height="110" rx="6" class="tbl"/>
+  <rect x="900" y="130" width="170" height="28" rx="6" class="th"/><text x="985" y="149" text-anchor="middle" class="lbl" font-size="13">Bitacora</text>
+  <text x="915" y="175" class="txt">id_bitacora PK</text><text x="915" y="193" class="txt">nombre</text><text x="915" y="211" class="txt">id_usuario FK</text><text x="915" y="229" class="txt">...</text>
+
+  <rect x="700" y="280" width="170" height="95" rx="6" class="tbl"/>
+  <rect x="700" y="280" width="170" height="28" rx="6" class="th"/><text x="785" y="299" text-anchor="middle" class="lbl" font-size="13">Registro</text>
+  <text x="715" y="325" class="txt">id_registro PK</text><text x="715" y="343" class="txt">detalle</text><text x="715" y="361" class="txt">...</text>
+
+  <rect x="900" y="280" width="170" height="95" rx="6" class="tbl"/>
+  <rect x="900" y="280" width="170" height="28" rx="6" class="th"/><text x="985" y="299" text-anchor="middle" class="lbl" font-size="13">Bitacora_Registro</text>
+  <text x="915" y="325" class="txt">id_bitacora FK</text><text x="915" y="343" class="txt">id_registro FK</text><text x="915" y="361" class="txt">PK compuesta</text>
+
+  <path d="M870,185 L900,185" class="arr"/>
+  <text x="874" y="176" class="small">1:N</text>
+  <path d="M870,327 L900,327" class="arr"/>
+  <text x="874" y="318" class="small">N:M</text>
+
+  <rect x="40" y="430" width="1020" height="50" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="60" y="452" class="small" fill="#9a3412"><tspan font-weight="700">Regla práctica:</tspan> 1:N → FK en el lado N. N:M → tabla asociativa con FKs (y PK compuesta o id propio). Validar cardinalidades con reglas de negocio.</text>
+  <text x="60" y="470" class="small" fill="#9a3412"><tspan font-weight="700">Error común:</tspan> crear campos multivalorados o duplicar columnas en vez de modelar la relación correctamente.</text>
+</svg>

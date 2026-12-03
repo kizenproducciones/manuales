@@ -1,4 +1,4 @@
-# Manual de la Samsung Galaxy Tab S6 Lite
+﻿# Manual de la Samsung Galaxy Tab S6 Lite
 
 > **Descripción:** Manual normalizado con formato profesional para consulta y mantenimiento.
 >
@@ -70,6 +70,14 @@
 ---
 
 ## 2. Para empezar: primera encendida y configuración inicial
+
+![Configuración inicial de la tablet](./img/configuracion_inicial_tablet.svg)
+
+*Cómo leer el diagrama: sigue el orden recomendado para dejar la tablet lista, segura y actualizada.*
+
+- **Para qué sirve:** evitar omisiones en el primer uso.
+- **Cuándo usarlo:** al configurar un dispositivo nuevo o restaurado.
+- **Error común:** no configurar bloqueo/pin o no actualizar el sistema.
 
 1. **Cargar la batería** antes de usar el dispositivo por primera vez o si ha estado sin uso durante mucho tiempo.
 2. **Encender el dispositivo** manteniendo pulsado el botón Función durante unos segundos.
@@ -155,6 +163,14 @@
 ---
 
 ## 7. Redes: Wi-Fi, datos móviles y Bluetooth
+
+![Conectividad en la tablet](./img/conectividad_tablet.svg)
+
+*Cómo leer el diagrama: cada tipo de conexión tiene un uso principal y limitaciones distintas.*
+
+- **Para qué sirve:** elegir la conexión correcta según la necesidad.
+- **Cuándo usarlo:** al conectar internet o periféricos.
+- **Error común:** dejar Bluetooth/Wi-Fi activos sin necesidad o no revisar consumo de datos.
 
 ### 7.1 Wi-Fi
 
@@ -407,7 +423,7 @@ Enlace a Windows / Smart View / Samsung Flow: conexión con PC/TV/dispositivos c
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_tablet.svg" alt="Infografía de síntesis analítica: Uso de Tablet" width="100%" /></p>
+![Infografía de síntesis analítica: Uso de Tablet](./img/infografia_sintesis_analitica_tablet.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -416,6 +432,7 @@ Enlace a Windows / Smart View / Samsung Flow: conexión con PC/TV/dispositivos c
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de configuración inicial y conectividad, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen

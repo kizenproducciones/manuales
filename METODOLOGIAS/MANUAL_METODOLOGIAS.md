@@ -1,4 +1,4 @@
-# MANUAL DE ESTUDIO — METODOLOGÍAS Y CALIDAD DEL SOFTWARE
+﻿# MANUAL DE ESTUDIO — METODOLOGÍAS Y CALIDAD DEL SOFTWARE
 
 **Asignatura:** Metodologías y Calidad del Software (MCSW) · 4.º semestre · TNS Analista Programador / Ingeniería de Sistemas  
 **Instituto Profesional Virginio Gómez — Sede Concepción, Chile** · **Docente:** Carla Rojas Viveros  
@@ -45,6 +45,14 @@ Este documento está diseñado para **estudiar, entender y aplicar** el ramo. Ca
 ---
 
 ## UNIDAD 0 — MAPA GENERAL DEL RAMO
+
+![Cadena metodológica del software](./img/cadena_metodologica.svg)
+
+*Cómo leer el diagrama: el software fluye por etapas conectadas; las decisiones tempranas impactan pruebas, operación y evolución.*
+
+- **Para qué sirve:** tener una visión de extremo a extremo del desarrollo.
+- **Cuándo usarlo:** al estudiar el ramo o planificar un proyecto.
+- **Error común:** ver cada etapa como aislada.
 
 **Objetivo:** Ubicar el ramo como una cadena completa, desde fundamentos hasta mantenimiento, y distinguir los aportes de Pressman, Sommerville y la práctica local.
 
@@ -342,6 +350,14 @@ Objetivo: **“entregar a tiempo software operativo de alta calidad”**.
 ---
 
 ## UNIDAD 4 — INGENIERÍA DE REQUISITOS
+
+![Requisitos y calidad](./img/requisitos_calidad.svg)
+
+*Cómo leer el diagrama: la calidad nace en requisitos claros y verificables, no solo en pruebas finales.*
+
+- **Para qué sirve:** conectar ingeniería de requisitos con calidad.
+- **Cuándo usarlo:** al levantar, especificar y validar requisitos.
+- **Error común:** aceptar requisitos sin criterios de aceptación medibles.
 
 **Objetivo:** Ejecutar el ciclo de IR: elicitar, analizar, negociar, priorizar, especificar, validar y gestionar cambios.
 
@@ -987,7 +1003,7 @@ SimulaFin       = meses = piso(totalDisponible / totalEgresos)
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_metodologias.svg" alt="Infografía de síntesis analítica: Metodologías de Desarrollo" width="100%" /></p>
+![Infografía de síntesis analítica: Metodologías de Desarrollo](./img/infografia_sintesis_analitica_metodologias.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 

@@ -1,4 +1,4 @@
-# Manual C# — Síntesis Didáctica y Práctica
+﻿# Manual C# — Síntesis Didáctica y Práctica
 
 Manual de referencia para aprender C# desde fundamentos de consola hasta programación orientada a objetos, colecciones, persistencia y nociones de acceso a datos.
 
@@ -6,7 +6,7 @@ Manual de referencia para aprender C# desde fundamentos de consola hasta program
 
 | Campo | Valor |
 |---|---|
-| **Versión** | 1.0 |
+| **Versión** | 1.2 |
 | **Fecha** | 2026-12-03 |
 | **Estado** | Vigente |
 | **Origen de datos** | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -52,6 +52,14 @@ Manual de referencia para aprender C# desde fundamentos de consola hasta program
 ---
 
 ## 2. Entorno y estructura de un proyecto C#
+
+![Flujo de C# en .NET: del código a la ejecución](./img/flujo_dotnet.svg)
+
+*Cómo leer el diagrama: sigue el camino desde el archivo `.cs` hasta la ejecución en el runtime de .NET. Distingue errores de compilación de errores de ejecución.*
+
+- **Para qué sirve:** entender dónde se compila y dónde se ejecuta un programa C#.
+- **Cuándo usarlo:** al crear proyectos, compilar con `dotnet build` o ejecutar con `dotnet run`.
+- **Error común:** confundir un error de compilación (no genera assembly) con una excepción en runtime.
 
 ### 2.1 Archivos comunes
 
@@ -278,6 +286,14 @@ Usa `static` para utilidades generales; usa instancia para comportamiento ligado
 
 ## 7. Clases, objetos y constructores
 
+![POO en C#: clase, objeto y encapsulación](./img/poo_clase_objeto.svg)
+
+*Cómo leer el diagrama: la clase es el molde; `new` crea objetos con estado propio; las propiedades/validación protegen el estado interno.*
+
+- **Para qué sirve:** visualizar la relación entre clase, instancias y encapsulación.
+- **Cuándo usarlo:** al modelar entidades del dominio y definir reglas de validación.
+- **Error común:** exponer campos públicos mutables o dejar objetos en estado inválido.
+
 ### 7.1 Clase y objeto
 
 Una **clase** define estructura y comportamiento; un **objeto** es una instancia concreta.
@@ -385,6 +401,14 @@ Separar `ToString()` (humano) de `ToCsvString()` (formato de persistencia) evita
 ---
 
 ## 10. Colecciones y LINQ
+
+![Pipeline de colecciones y LINQ en C#](./img/linq_pipeline.svg)
+
+*Cómo leer el diagrama: la colección entra al pipeline, se filtra/proyecta/ordena y al final se materializa con `ToList()` o se obtiene un elemento.*
+
+- **Para qué sirve:** consultar colecciones de forma declarativa y legible.
+- **Cuándo usarlo:** para filtrar, buscar, validar existencia o transformar datos en memoria.
+- **Error común:** olvidar `using System.Linq;` o no manejar `null` tras `FirstOrDefault()`.
 
 ### 10.1 Listas
 
@@ -798,6 +822,10 @@ Esto permite cambiar la implementación (JSON -> SQLite -> API) sin reescribir l
 
 ### 11.15 ¿Qué persistencia elegir?
 
+![Decisión de persistencia en C#](./img/persistencia_decision.svg)
+
+*Cómo leer el diagrama: parte por la complejidad de los datos; si crecen las consultas, relaciones o concurrencia, pasa a SQLite/BD.*
+
 | Escenario | Recomendación |
 |---|---|
 | Configuración simple | JSON |
@@ -813,7 +841,7 @@ Esto permite cambiar la implementación (JSON -> SQLite -> API) sin reescribir l
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_csharp.svg" alt="Infografía de síntesis analítica: C# y Persistencia" width="100%" /></p>
+![Infografía de síntesis analítica: C# y Persistencia](./img/infografia_sintesis_analitica_csharp.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -822,6 +850,7 @@ Esto permite cambiar la implementación (JSON -> SQLite -> API) sin reescribir l
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.2 | 2026-12-03 | Mejora didáctica visual: se agregaron diagramas SVG (flujo .NET, POO clase/objeto/encapsulación, pipeline LINQ, decisión de persistencia), bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.1 | 2026-12-03 | Ampliación didáctica y completa de persistencia: texto/binario, rutas, escritura atómica, SQLite ADO.NET, EF Core, Repository/DAO, checklist y criterios de selección. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Variables y expansión en BAT">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+      .box{fill:#fff;stroke:#2563eb;stroke-width:2}.boxg{fill:#ecfdf5;stroke:#059669;stroke-width:2}
+      .boxw{fill:#fff7ed;stroke:#d97706;stroke-width:2}.lbl{font-size:14px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12.5px;fill:#475569}.code{font-size:12px;fill:#0f172a;font-family:Consolas,monospace}
+      .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="470" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Variables y expansión en BAT</text>
+  <text x="40" y="70" class="sub">Diferencia clave: %VAR% se expande al leer la línea/bloque; !VAR! se expande en ejecución con delayed expansion.</text>
+
+  <rect x="40" y="100" width="320" height="150" rx="12" class="box"/>
+  <text x="60" y="128" class="lbl">Asignar / leer</text>
+  <text x="60" y="154" class="code">set NOMBRE=Ana</text>
+  <text x="60" y="176" class="code">echo %NOMBRE%</text>
+  <text x="60" y="202" class="txt">Entrada usuario: <tspan class="code">set /p VAR=</tspan></text>
+  <text x="60" y="224" class="txt">Args: <tspan class="code">%1 %2 %* %~dp0</tspan></text>
+
+  <rect x="390" y="100" width="320" height="150" rx="12" class="boxw"/>
+  <text x="410" y="128" class="lbl">Problema en bloques</text>
+  <text x="410" y="154" class="code">set N=0</text>
+  <text x="410" y="176" class="code">for %%i in (A B) do (</text>
+  <text x="430" y="198" class="code">set /a N+=1</text>
+  <text x="430" y="220" class="code">echo %N%  ← no cambia</text>
+  <text x="410" y="238" class="code">)</text>
+
+  <rect x="740" y="100" width="320" height="150" rx="12" class="boxg"/>
+  <text x="760" y="128" class="lbl">Solución: delayed expansion</text>
+  <text x="760" y="154" class="code">setlocal EnableDelayedExpansion</text>
+  <text x="760" y="176" class="code">for %%i in (A B) do (</text>
+  <text x="780" y="198" class="code">set /a N+=1</text>
+  <text x="780" y="220" class="code">echo !N!  ← cambia</text>
+  <text x="760" y="238" class="code">)</text>
+
+  <path d="M360,175 L390,175" class="arr"/>
+  <path d="M710,175 L740,175" class="arr"/>
+
+  <rect x="40" y="280" width="1020" height="80" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="60" y="306" class="lbl">Variables de entorno útiles</text>
+  <text x="60" y="330" class="txt"><tspan class="code">%USERNAME%</tspan> usuario · <tspan class="code">%COMPUTERNAME%</tspan> equipo · <tspan class="code">%USERPROFILE%</tspan> perfil · <tspan class="code">%TEMP%</tspan> temporal · <tspan class="code">%CD%</tspan> dir actual · <tspan class="code">%DATE%/%TIME%</tspan> fecha/hora · <tspan class="code">%ERRORLEVEL%</tspan> salida · <tspan class="code">%~dp0</tspan> carpeta del script</text>
+
+  <rect x="40" y="385" width="1020" height="58" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="60" y="408" class="txt"><tspan font-weight="700">Error común:</tspan> usar <tspan class="code">%VAR%</tspan> dentro de un <tspan class="code">for</tspan>/bloque y esperar el valor actualizado. <tspan font-weight="700">Regla:</tspan> si cambia dentro del bloque, usa <tspan class="code">!VAR!</tspan> con <tspan class="code">EnableDelayedExpansion</tspan>.</text>
+  <text x="60" y="428" class="txt"><tspan font-weight="700">Cuidado:</tspan> <tspan class="code">set VAR= valor</tspan> incluye el espacio; usa <tspan class="code">set "VAR=valor"</tspan>.</text>
+</svg>

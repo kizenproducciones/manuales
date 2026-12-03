@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Flujo básico de Git</text>
+<text x="40" y="70" font-size="14" fill="#475569">Git mueve cambios por estados: Working Directory → Staging → Repository local → Remoto.</text>
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect x="40" y="120" width="220" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="300" y="120" width="220" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="560" y="120" width="220" height="90" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="820" y="120" width="220" height="90" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<g font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle"><text x="150" y="150">Working Dir</text><text x="410" y="150">Staging</text><text x="670" y="150">Repo local</text><text x="930" y="150">Remoto</text></g>
+<g font-size="12" fill="#475569" text-anchor="middle"><text x="150" y="173">editas archivos</text><text x="410" y="173">git add</text><text x="670" y="173">git commit</text><text x="930" y="173">git push/pull</text></g>
+<path d="M260,165 L300,165 M520,165 L560,165 M780,165 L820,165" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+<path d="M820,190 L780,190" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#g)"/><text x="800" y="206" font-size="11" fill="#64748b" text-anchor="middle">pull/fetch</text>
+<rect x="40" y="245" width="1020" height="80" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="270" font-size="12" fill="#9a3412"><tspan font-weight="700">Para qué sirve:</tspan> entender qué hace cada comando antes de usarlo. <tspan font-weight="700">Error común:</tspan> hacer commit sin revisar <tspan font-family="Consolas,monospace">git status</tspan> o <tspan font-family="Consolas,monospace">git diff</tspan>.</text>
+</svg>

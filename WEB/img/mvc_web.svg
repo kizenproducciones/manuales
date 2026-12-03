@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Patrón MVC en aplicaciones web</text>
+<text x="40" y="70" font-size="14" fill="#475569">Modelo maneja datos, Vista presenta, Controlador coordina la petición y la respuesta.</text>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect x="450" y="120" width="200" height="80" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="140" y="250" width="200" height="80" rx="12" fill="#fff" stroke="#059669" stroke-width="2"/>
+<rect x="760" y="250" width="200" height="80" rx="12" fill="#fff" stroke="#d97706" stroke-width="2"/>
+<text x="550" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Controlador</text><text x="550" y="177" text-anchor="middle" font-size="12" fill="#475569">recibe petición</text>
+<text x="240" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Modelo</text><text x="240" y="307" text-anchor="middle" font-size="12" fill="#475569">datos/reglas</text>
+<text x="860" y="285" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Vista</text><text x="860" y="307" text-anchor="middle" font-size="12" fill="#475569">UI/HTML</text>
+<path d="M450,180 L340,260" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#m)"/>
+<path d="M650,180 L760,260" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#m)"/>
+<path d="M340,290 L760,290" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#m)"/>
+<text x="550" y="282" text-anchor="middle" font-size="11" fill="#64748b">datos para mostrar</text>
+<rect x="40" y="20" width="0" height="0" fill="none"/>
+</svg>

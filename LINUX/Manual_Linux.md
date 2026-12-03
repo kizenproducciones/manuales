@@ -1,4 +1,4 @@
-# Manual Completo de Linux
+﻿# Manual Completo de Linux
 
 > **Descripción:** Guía profesional, didáctica y práctica de Linux para estudio, laboratorio y administración básica. Integra contenido extraído y depurado de la fuente institucional, más aportes técnicos complementarios para un uso moderno.
 
@@ -82,6 +82,14 @@ Linux es un sistema operativo tipo Unix, **multiusuario** y **multitarea**, ampl
 ---
 
 ## 2. Arquitectura y componentes del sistema
+
+![Arquitectura de Linux](./img/arquitectura_linux.svg)
+
+*Cómo leer el diagrama: las aplicaciones no tocan el hardware directamente; pasan por syscalls al kernel.*
+
+- **Para qué sirve:** comprender cómo se organiza el sistema operativo.
+- **Cuándo usarlo:** al estudiar procesos, permisos, drivers o servicios.
+- **Error común:** confundir shell, kernel y distribución.
 
 ### 2.1 Capas
 
@@ -424,6 +432,14 @@ sudo -l
 ---
 
 ## 10. Permisos y propiedad
+
+![Permisos en Linux](./img/permisos_linux.svg)
+
+*Cómo leer el diagrama: interpreta rwx por usuario/grupo/otros y usa chmod/chown con mínimo privilegio.*
+
+- **Para qué sirve:** controlar acceso a archivos y scripts.
+- **Cuándo usarlo:** al administrar usuarios, despliegues o scripts ejecutables.
+- **Error común:** usar `chmod 777` como solución rápida.
 
 ### 10.1 Modelo de permisos
 
@@ -986,7 +1002,7 @@ ssh user@host; scp file user@host:/path; rsync -avh src/ user@host:/dst/
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_linux.svg" alt="Infografía de síntesis analítica: Linux" width="100%" /></p>
+![Infografía de síntesis analítica: Linux](./img/infografia_sintesis_analitica_linux.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 

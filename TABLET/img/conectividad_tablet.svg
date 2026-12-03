@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Conectividad en la tablet</text>
+<text x="40" y="70" font-size="14" fill="#475569">Wi-Fi, datos móviles y Bluetooth resuelven necesidades distintas: internet, movilidad y periféricos.</text>
+<rect x="40" y="120" width="320" height="150" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="390" y="120" width="320" height="150" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="740" y="120" width="320" height="150" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<g font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle"><text x="200" y="150">Wi-Fi</text><text x="550" y="150">Datos móviles</text><text x="900" y="150">Bluetooth</text></g>
+<g font-size="12" fill="#475569" text-anchor="middle"><text x="200" y="178">Internet en casa/oficina</text><text x="200" y="200">Ahorra datos móviles</text><text x="200" y="225">Requiere red y clave</text>
+<text x="550" y="178">Internet fuera de Wi-Fi</text><text x="550" y="200">Depende del plan/SIM</text><text x="550" y="225">Controlar consumo</text>
+<text x="900" y="178">Audífonos, teclado, S Pen</text><text x="900" y="200">Corto alcance</text><text x="900" y="225">Emparejar dispositivo</text></g>
+<rect x="40" y="290" width="1020" height="45" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="317" font-size="12" fill="#9a3412"><tspan font-weight="700">Error común:</tspan> confundir falta de internet con falla del dispositivo; revisar Wi-Fi/datos, modo avión y señal primero.</text>
+</svg>

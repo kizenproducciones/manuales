@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="420" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Modelos OSI y TCP/IP</text>
+<text x="40" y="70" font-size="14" fill="#475569">OSI es el modelo conceptual (7 capas); TCP/IP es el modelo práctico usado en redes reales (4 capas).</text>
+<g font-size="12" font-weight="700" fill="#1e293b">
+<rect x="60" y="110" width="300" height="34" rx="6" fill="#dbeafe" stroke="#2563eb"/><text x="210" y="132" text-anchor="middle">7 Aplicación</text>
+<rect x="60" y="148" width="300" height="34" rx="6" fill="#dbeafe" stroke="#2563eb"/><text x="210" y="170" text-anchor="middle">6 Presentación</text>
+<rect x="60" y="186" width="300" height="34" rx="6" fill="#dbeafe" stroke="#2563eb"/><text x="210" y="208" text-anchor="middle">5 Sesión</text>
+<rect x="60" y="224" width="300" height="34" rx="6" fill="#dcfce7" stroke="#059669"/><text x="210" y="246" text-anchor="middle">4 Transporte</text>
+<rect x="60" y="262" width="300" height="34" rx="6" fill="#fef3c7" stroke="#d97706"/><text x="210" y="284" text-anchor="middle">3 Red</text>
+<rect x="60" y="300" width="300" height="34" rx="6" fill="#ffe4e6" stroke="#e11d48"/><text x="210" y="322" text-anchor="middle">2 Enlace de datos</text>
+<rect x="60" y="338" width="300" height="34" rx="6" fill="#ffe4e6" stroke="#e11d48"/><text x="210" y="360" text-anchor="middle">1 Física</text>
+</g>
+<text x="210" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">OSI</text>
+<g font-size="12" font-weight="700" fill="#1e293b">
+<rect x="500" y="110" width="320" height="110" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="660" y="170" text-anchor="middle">Aplicación</text>
+<rect x="500" y="224" width="320" height="34" rx="8" fill="#dcfce7" stroke="#059669"/><text x="660" y="246" text-anchor="middle">Transporte</text>
+<rect x="500" y="262" width="320" height="34" rx="8" fill="#fef3c7" stroke="#d97706"/><text x="660" y="284" text-anchor="middle">Internet</text>
+<rect x="500" y="300" width="320" height="72" rx="8" fill="#ffe4e6" stroke="#e11d48"/><text x="660" y="340" text-anchor="middle">Acceso a red</text>
+</g>
+<text x="660" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">TCP/IP</text>
+<rect x="860" y="140" width="200" height="180" rx="12" fill="#fff" stroke="#cbd5e1"/>
+<text x="960" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Ejemplos</text>
+<text x="875" y="198" font-size="11.5" fill="#475569">HTTP/DNS/SMTP</text>
+<text x="875" y="238" font-size="11.5" fill="#475569">TCP/UDP</text>
+<text x="875" y="276" font-size="11.5" fill="#475569">IP/ICMP</text>
+<text x="875" y="330" font-size="11.5" fill="#475569">Ethernet/Wi-Fi</text>
+</svg>

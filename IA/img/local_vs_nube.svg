@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="380" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Agente local vs nube</text>
+<text x="40" y="70" font-size="14" fill="#475569">Elegir depende de privacidad, costo, latencia, capacidad del hardware y calidad del modelo.</text>
+<rect x="40" y="110" width="500" height="200" rx="14" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="560" y="110" width="500" height="200" rx="14" fill="#fff" stroke="#059669" stroke-width="2"/>
+<text x="290" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">Local</text>
+<text x="810" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#166534">Nube</text>
+<g font-size="12" fill="#475569"><text x="70" y="175">+ Privacidad/control de datos</text><text x="70" y="200">+ Sin costo por token</text><text x="70" y="225">+ Funciona offline (según setup)</text><text x="70" y="250">- Requiere hardware</text><text x="70" y="275">- Modelos pueden ser menores</text>
+<text x="590" y="175">+ Modelos muy potentes</text><text x="590" y="200">+ Escala sin hardware local</text><text x="590" y="225">+ Fácil acceso</text><text x="590" y="250">- Costo por uso</text><text x="590" y="275">- Datos salen del entorno</text></g>
+<rect x="40" y="325" width="1020" height="40" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="350" font-size="12" fill="#9a3412"><tspan font-weight="700">Regla práctica:</tspan> usa local para privacidad/prototipo; nube o híbrido cuando necesites mayor capacidad.</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Configuración inicial de la tablet</text>
+<text x="40" y="70" font-size="14" fill="#475569">Un inicio ordenado evita problemas: carga, encendido, cuenta, red, seguridad y actualización.</text>
+<defs><marker id="t" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<g fill="#fff" stroke="#2563eb" stroke-width="2"><rect x="40" y="130" width="160" height="75" rx="12"/><rect x="225" y="130" width="160" height="75" rx="12"/><rect x="410" y="130" width="160" height="75" rx="12"/><rect x="595" y="130" width="160" height="75" rx="12"/><rect x="780" y="130" width="130" height="75" rx="12"/><rect x="935" y="130" width="125" height="75" rx="12" fill="#ecfdf5" stroke="#059669"/></g>
+<g font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle"><text x="120" y="160">Cargar</text><text x="305" y="160">Encender</text><text x="490" y="160">Idioma/Cuenta</text><text x="675" y="160">Wi-Fi</text><text x="845" y="160">Seguridad</text><text x="997" y="160">Actualizar</text></g>
+<path d="M200,167 L225,167 M385,167 L410,167 M570,167 L595,167 M755,167 L780,167 M910,167 L935,167" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#t)"/>
+<rect x="40" y="245" width="1020" height="75" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="270" font-size="12" fill="#9a3412"><tspan font-weight="700">Para qué sirve:</tspan> dejar el dispositivo listo y seguro. <tspan font-weight="700">Error común:</tspan> omitir actualización, bloqueo de pantalla o copia de seguridad.</text>
+</svg>

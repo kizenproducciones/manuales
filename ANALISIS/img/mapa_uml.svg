@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Mapa de diagramas UML">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .p{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.5}
+      .h{font-size:15px;font-weight:700}
+      .lbl{font-size:13px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12px;fill:#475569}
+    </style>
+  </defs>
+  <rect width="1100" height="500" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Mapa de UML: ¿qué diagrama usar?</text>
+  <text x="40" y="70" class="sub">Selecciona el diagrama según la pregunta que necesitas responder. No hace falta modelar todo siempre.</text>
+
+  <rect x="40" y="100" width="330" height="330" rx="14" class="p"/>
+  <rect x="40" y="100" width="330" height="42" rx="14" fill="#dbeafe"/>
+  <text x="60" y="126" class="h" fill="#1d4ed8">Estructura</text>
+  <text x="60" y="160" class="txt">Pregunta: ¿cómo está organizado el sistema?</text>
+  <rect x="60" y="180" width="290" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe"/><text x="75" y="201" class="lbl">Clases</text><text x="75" y="219" class="txt">Entidades, atributos, métodos y relaciones.</text>
+  <rect x="60" y="242" width="290" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe"/><text x="75" y="263" class="lbl">Componentes</text><text x="75" y="281" class="txt">Módulos, interfaces y dependencias.</text>
+  <rect x="60" y="304" width="290" height="52" rx="8" fill="#eff6ff" stroke="#bfdbfe"/><text x="75" y="325" class="lbl">Despliegue</text><text x="75" y="343" class="txt">Dónde se ejecuta: servidores, nodos, artefactos.</text>
+  <text x="60" y="385" class="txt" fill="#1d4ed8">Útil en: diseño, arquitectura, modelo de datos OO.</text>
+
+  <rect x="385" y="100" width="330" height="330" rx="14" class="p"/>
+  <rect x="385" y="100" width="330" height="42" rx="14" fill="#dcfce7"/>
+  <text x="405" y="126" class="h" fill="#166534">Comportamiento</text>
+  <text x="405" y="160" class="txt">Pregunta: ¿qué hace el sistema y cómo fluye?</text>
+  <rect x="405" y="180" width="290" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/><text x="420" y="201" class="lbl">Casos de uso</text><text x="420" y="219" class="txt">Funciones visibles para actores.</text>
+  <rect x="405" y="242" width="290" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/><text x="420" y="263" class="lbl">Actividad</text><text x="420" y="281" class="txt">Flujo de trabajo, decisiones y concurrencia.</text>
+  <rect x="405" y="304" width="290" height="52" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/><text x="420" y="325" class="lbl">Estado</text><text x="420" y="343" class="txt">Ciclo de vida de un objeto ante eventos.</text>
+  <text x="405" y="385" class="txt" fill="#166534">Útil en: requisitos, procesos, reglas de negocio.</text>
+
+  <rect x="730" y="100" width="330" height="330" rx="14" class="p"/>
+  <rect x="730" y="100" width="330" height="42" rx="14" fill="#ffedd5"/>
+  <text x="750" y="126" class="h" fill="#9a3412">Interacción</text>
+  <text x="750" y="160" class="txt">Pregunta: ¿cómo colaboran los objetos en el tiempo?</text>
+  <rect x="750" y="180" width="290" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa"/><text x="765" y="201" class="lbl">Secuencia</text><text x="765" y="219" class="txt">Orden de mensajes entre actor/objetos.</text>
+  <rect x="750" y="242" width="290" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa"/><text x="765" y="263" class="lbl">Comunicación</text><text x="765" y="281" class="txt">Énfasis en relaciones entre participantes.</text>
+  <rect x="750" y="304" width="290" height="52" rx="8" fill="#fff7ed" stroke="#fed7aa"/><text x="765" y="325" class="lbl">Tiempo (timing)</text><text x="765" y="343" class="txt">Restricciones temporales en interacciones.</text>
+  <text x="750" y="385" class="txt" fill="#9a3412">Útil en: detalle de escenarios y diseño técnico.</text>
+
+  <rect x="40" y="448" width="1020" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="60" y="470" class="txt"><tspan font-weight="700">Error común:</tspan> elegir diagramas por "moda" y no por la pregunta que se necesita responder.</text>
+</svg>

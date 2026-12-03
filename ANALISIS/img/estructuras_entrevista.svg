@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Estructuras de entrevista: embudo, pirámide y diamante">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .lbl{font-size:14px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12px;fill:#475569}
+      .box{fill:#ffffff;stroke:#cbd5e1}
+    </style>
+  </defs>
+  <rect width="1100" height="430" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Estructuras de entrevista</text>
+  <text x="40" y="70" class="sub">La secuencia de preguntas cambia según el objetivo, el tiempo disponible y el perfil del entrevistado.</text>
+
+  <!-- Embudo -->
+  <rect x="40" y="100" width="320" height="280" rx="14" class="box"/>
+  <text x="200" y="130" text-anchor="middle" class="lbl">Embudo</text>
+  <polygon points="90,160 310,160 270,210 130,210" fill="#dbeafe" stroke="#2563eb"/>
+  <polygon points="130,220 270,220 245,270 155,270" fill="#bfdbfe" stroke="#2563eb"/>
+  <polygon points="155,280 245,280 225,325 175,325" fill="#93c5fd" stroke="#2563eb"/>
+  <text x="200" y="188" text-anchor="middle" class="txt">Abiertas / generales</text>
+  <text x="200" y="248" text-anchor="middle" class="txt">Exploración</text>
+  <text x="200" y="306" text-anchor="middle" class="txt">Cerradas / detalle</text>
+  <text x="200" y="355" text-anchor="middle" class="txt">Usar con jefaturas o visión global.</text>
+
+  <!-- Pirámide -->
+  <rect x="390" y="100" width="320" height="280" rx="14" class="box"/>
+  <text x="550" y="130" text-anchor="middle" class="lbl">Pirámide</text>
+  <polygon points="505,160 595,160 575,205 525,205" fill="#dcfce7" stroke="#059669"/>
+  <polygon points="480,215 620,215 595,265 505,265" fill="#bbf7d0" stroke="#059669"/>
+  <polygon points="440,275 660,275 620,325 480,325" fill="#86efac" stroke="#059669"/>
+  <text x="550" y="186" text-anchor="middle" class="txt">Cerradas / específicas</text>
+  <text x="550" y="244" text-anchor="middle" class="txt">Ampliación</text>
+  <text x="550" y="304" text-anchor="middle" class="txt">Abiertas / opinión</text>
+  <text x="550" y="355" text-anchor="middle" class="txt">Útil con poco tiempo o entrevistado inseguro.</text>
+
+  <!-- Diamante -->
+  <rect x="740" y="100" width="320" height="280" rx="14" class="box"/>
+  <text x="900" y="130" text-anchor="middle" class="lbl">Diamante / doble pirámide</text>
+  <polygon points="855,160 945,160 925,195 875,195" fill="#fef3c7" stroke="#d97706"/>
+  <polygon points="820,205 980,205 945,245 855,245" fill="#fde68a" stroke="#d97706"/>
+  <polygon points="855,255 945,255 925,290 875,290" fill="#fcd34d" stroke="#d97706"/>
+  <polygon points="875,300 925,300 910,325 890,325" fill="#fbbf24" stroke="#d97706"/>
+  <text x="900" y="181" text-anchor="middle" class="txt">Cerradas</text>
+  <text x="900" y="229" text-anchor="middle" class="txt">Abiertas / explorar</text>
+  <text x="900" y="276" text-anchor="middle" class="txt">Cerradas / confirmar</text>
+  <text x="900" y="355" text-anchor="middle" class="txt">Útil cuando hay tiempo y se requiere precisión.</text>
+</svg>

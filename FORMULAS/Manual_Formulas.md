@@ -1,4 +1,4 @@
-# Manual de Matemáticas, Álgebra, Geometría y Fórmulas
+﻿  # Manual de Matemáticas, Álgebra, Geometría y Fórmulas
 
 > Referencia rápida y didáctica de fórmulas y procedimientos de matemática, álgebra, geometría, trigonometría, vectores, matrices, estadística y conversiones.
 >
@@ -6,7 +6,7 @@
 > 
 > | Campo | Valor |
 > |---|---|
-> | Versión | 1.0 |
+> | Versión | 1.1 |
 > | Fecha | 2026-12-03 |
 > | Estado | Vigente |
 > | Origen de datos | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -25,61 +25,80 @@
 
 ## Índice
 
-- [Ficha del documento](#ficha-del-documento)
-- [1. Aritmética y álgebra básica](#1-aritmética-y-álgebra-básica)
-  - [1.1 Propiedades](#11-propiedades)
-  - [1.2 Fracciones](#12-fracciones)
-  - [1.3 Porcentajes](#13-porcentajes)
-- [2. Potencias, radicales y logaritmos](#2-potencias-radicales-y-logaritmos)
-  - [2.1 Potencias](#21-potencias)
-  - [2.2 Radicales](#22-radicales)
-  - [2.3 Logaritmos](#23-logaritmos)
-- [3. Productos notables y factorización](#3-productos-notables-y-factorización)
-- [4. Ecuaciones e inecuaciones](#4-ecuaciones-e-inecuaciones)
-  - [4.1 Ecuación lineal](#41-ecuación-lineal)
-  - [4.2 Ecuación cuadrática](#42-ecuación-cuadrática)
-  - [4.3 Sistemas lineales 2x2](#43-sistemas-lineales-2x2)
-  - [4.4 Inecuaciones](#44-inecuaciones)
-- [5. Función lineal y ecuación de la recta](#5-función-lineal-y-ecuación-de-la-recta)
-  - [5.1 Formas de la recta](#51-formas-de-la-recta)
-  - [5.2 Interpretación de la pendiente](#52-interpretación-de-la-pendiente)
-  - [5.3 Ejemplo base (fuente: manual-bolsillo-matematicas)](#53-ejemplo-base-fuente-manual-bolsillo-matematicas)
-- [6. Función cuadrática](#6-función-cuadrática)
-  - [6.1 Elementos](#61-elementos)
-  - [6.2 Observaciones útiles](#62-observaciones-útiles)
-- [7. Geometría plana](#7-geometría-plana)
-  - [7.1 Perímetros y áreas](#71-perímetros-y-áreas)
-  - [7.2 Triángulo](#72-triángulo)
-  - [7.3 Circunferencia y círculo](#73-circunferencia-y-círculo)
-- [8. Geometría del espacio](#8-geometría-del-espacio)
-- [9. Trigonometría](#9-trigonometría)
-  - [9.1 Razones en triángulo rectángulo](#91-razones-en-triángulo-rectángulo)
-  - [9.2 Identidades básicas](#92-identidades-básicas)
-  - [9.3 Leyes](#93-leyes)
-  - [9.4 Valores comunes](#94-valores-comunes)
-- [10. Vectores, matrices y sistemas lineales](#10-vectores-matrices-y-sistemas-lineales)
-  - [10.1 Vectores](#101-vectores)
-  - [10.2 Matrices](#102-matrices)
-  - [10.3 Determinantes](#103-determinantes)
-  - [10.4 Sistemas lineales](#104-sistemas-lineales)
-- [11. Estadística y probabilidad básica](#11-estadística-y-probabilidad-básica)
-  - [11.1 Estadística descriptiva](#111-estadística-descriptiva)
-  - [11.2 Probabilidad](#112-probabilidad)
-- [12. Unidades y conversiones útiles](#12-unidades-y-conversiones-útiles)
-- [13. Ejercicios prácticos resueltos](#13-ejercicios-prácticos-resueltos)
-  - [13.1 Ecuación de la recta desde dos puntos](#131-ecuación-de-la-recta-desde-dos-puntos)
-  - [13.2 Función cuadrática: vértice y raíces](#132-función-cuadrática-vértice-y-raíces)
-  - [13.3 Optimización con parábola (fuente: manual-bolsillo-matematicas)](#133-optimización-con-parábola-fuente-manual-bolsillo-matematicas)
-  - [13.4 Sistema lineal por Cramer](#134-sistema-lineal-por-cramer)
-  - [13.5 Porcentaje de variación](#135-porcentaje-de-variación)
-- [14. Chuleta rápida](#14-chuleta-rápida)
-- [Control de cambios](#control-de-cambios)
-- [Nota de mantenimiento y origen](#nota-de-mantenimiento-y-origen)
+- [Manual de Matemáticas, Álgebra, Geometría y Fórmulas](#manual-de-matemáticas-álgebra-geometría-y-fórmulas)
+  - [Ficha del documento](#ficha-del-documento)
+  - [Índice](#índice)
+  - [1. Aritmética y álgebra básica](#1-aritmética-y-álgebra-básica)
+    - [1.1 Propiedades](#11-propiedades)
+    - [1.2 Fracciones](#12-fracciones)
+    - [1.3 Porcentajes](#13-porcentajes)
+  - [2. Potencias, radicales y logaritmos](#2-potencias-radicales-y-logaritmos)
+    - [2.1 Potencias](#21-potencias)
+    - [2.2 Radicales](#22-radicales)
+    - [2.3 Logaritmos](#23-logaritmos)
+  - [3. Productos notables y factorización](#3-productos-notables-y-factorización)
+  - [4. Ecuaciones e inecuaciones](#4-ecuaciones-e-inecuaciones)
+    - [4.1 Ecuación lineal](#41-ecuación-lineal)
+    - [4.2 Ecuación cuadrática](#42-ecuación-cuadrática)
+    - [4.3 Sistemas lineales 2x2](#43-sistemas-lineales-2x2)
+    - [4.4 Inecuaciones](#44-inecuaciones)
+  - [5. Función lineal y ecuación de la recta](#5-función-lineal-y-ecuación-de-la-recta)
+    - [5.1 Formas de la recta](#51-formas-de-la-recta)
+    - [5.2 Interpretación de la pendiente](#52-interpretación-de-la-pendiente)
+    - [5.3 Ejemplo base (fuente: manual-bolsillo-matematicas)](#53-ejemplo-base-fuente-manual-bolsillo-matematicas)
+  - [6. Función cuadrática](#6-función-cuadrática)
+    - [6.1 Elementos](#61-elementos)
+    - [6.2 Observaciones útiles](#62-observaciones-útiles)
+  - [7. Geometría plana](#7-geometría-plana)
+    - [7.1 Perímetros y áreas](#71-perímetros-y-áreas)
+    - [7.2 Triángulo](#72-triángulo)
+    - [7.3 Circunferencia y círculo](#73-circunferencia-y-círculo)
+  - [8. Geometría del espacio](#8-geometría-del-espacio)
+  - [9. Trigonometría](#9-trigonometría)
+    - [9.1 Razones en triángulo rectángulo](#91-razones-en-triángulo-rectángulo)
+    - [9.2 Identidades básicas](#92-identidades-básicas)
+    - [9.3 Leyes](#93-leyes)
+    - [9.4 Valores comunes](#94-valores-comunes)
+  - [10. Vectores, matrices y sistemas lineales](#10-vectores-matrices-y-sistemas-lineales)
+    - [10.1 Vectores](#101-vectores)
+    - [10.2 Matrices](#102-matrices)
+    - [10.3 Determinantes](#103-determinantes)
+    - [10.4 Sistemas lineales](#104-sistemas-lineales)
+  - [11. Estadística y probabilidad básica](#11-estadística-y-probabilidad-básica)
+    - [11.1 Estadística descriptiva](#111-estadística-descriptiva)
+    - [11.2 Probabilidad](#112-probabilidad)
+  - [12. Unidades y conversiones útiles](#12-unidades-y-conversiones-útiles)
+  - [13. Ejercicios prácticos resueltos](#13-ejercicios-prácticos-resueltos)
+    - [13.1 Ecuación de la recta desde dos puntos](#131-ecuación-de-la-recta-desde-dos-puntos)
+    - [13.2 Función cuadrática: vértice y raíces](#132-función-cuadrática-vértice-y-raíces)
+    - [13.3 Optimización con parábola (fuente: manual-bolsillo-matematicas)](#133-optimización-con-parábola-fuente-manual-bolsillo-matematicas)
+    - [13.4 Sistema lineal por Cramer](#134-sistema-lineal-por-cramer)
+    - [13.5 Porcentaje de variación](#135-porcentaje-de-variación)
+  - [14. Chuleta rápida](#14-chuleta-rápida)
+  - [Infografía de síntesis analítica](#infografía-de-síntesis-analítica)
+  - [Control de cambios](#control-de-cambios)
+  - [Nota de mantenimiento y origen](#nota-de-mantenimiento-y-origen)
 
 ---
 ## 1. Aritmética y álgebra básica
 
+![Mapa de fórmulas](./img/mapa_formulas.svg)
+
+*Cómo leer el diagrama: muestra la progresión de conceptos; cada bloque apoya al siguiente en la resolución de problemas.*
+
+- **Para qué sirve:** ubicar qué tipo de fórmula aplicar según el problema.
+- **Cuándo usarlo:** antes de resolver ejercicios o diseñar una hoja de fórmulas.
+- **Error común:** memorizar sin entender variables, unidades y condiciones.
+
 ### 1.1 Propiedades
+
+![Proceso de resolución de problemas con fórmulas](./img/proceso_resolucion_problemas.svg)
+
+*Cómo leer el diagrama: sigue los 5 pasos; verificar y comunicar son parte del resultado, no un extra.*
+
+- **Para qué sirve:** reducir errores de cálculo e interpretación.
+- **Cuándo usarlo:** en ejercicios, exámenes y problemas aplicados.
+- **Error común:** saltar la verificación de unidades y magnitud.
 
 | Propiedad | Suma | Multiplicación |
 |---|---|---|
@@ -516,7 +535,7 @@ Cramer:         xi = det(Ai) / det(A),  det(A) != 0
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_formulas.svg" alt="Infografía de síntesis analítica: Fórmulas Técnicas" width="100%" /></p>
+![Infografía de síntesis analítica: Fórmulas Técnicas](./img/infografia_sintesis_analitica_formulas.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -525,6 +544,7 @@ Cramer:         xi = det(Ai) / det(A),  det(A) != 0
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de mapa de fórmulas y proceso de resolución, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Tipos de IA y casos de uso</text>
+<text x="40" y="70" font-size="14" fill="#475569">Diferentes problemas requieren técnicas distintas: predicción, visión, lenguaje, recomendación o agentes.</text>
+<g fill="#fff" stroke="#2563eb" stroke-width="1.8">
+<rect x="40" y="110" width="200" height="110" rx="12"/><rect x="260" y="110" width="200" height="110" rx="12"/><rect x="480" y="110" width="200" height="110" rx="12"/><rect x="700" y="110" width="180" height="110" rx="12"/><rect x="900" y="110" width="160" height="110" rx="12"/>
+</g>
+<g font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle"><text x="140" y="138">ML predictivo</text><text x="360" y="138">Visión</text><text x="580" y="138">NLP/LLM</text><text x="790" y="138">Recomendación</text><text x="980" y="138">Agentes</text></g>
+<g font-size="11.5" fill="#475569" text-anchor="middle">
+<text x="140" y="164">clasificación,</text><text x="140" y="180">regresión</text><text x="140" y="200">fraude, demanda</text>
+<text x="360" y="164">detección, OCR,</text><text x="360" y="180">segmentación</text><text x="360" y="200">inspección visual</text>
+<text x="580" y="164">chat, resumen,</text><text x="580" y="180">extracción</text><text x="580" y="200">asistentes</text>
+<text x="790" y="164">ranking,</text><text x="790" y="180">personalización</text><text x="790" y="200">contenido/productos</text>
+<text x="980" y="164">planifica y</text><text x="980" y="180">usa herramientas</text><text x="980" y="200">automatización</text>
+</g>
+<rect x="40" y="250" width="1020" height="75" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="275" font-size="12" fill="#9a3412"><tspan font-weight="700">Para qué sirve:</tspan> elegir la técnica según el problema. <tspan font-weight="700">Error común:</tspan> usar un LLM para todo cuando un modelo simple, reglas o una consulta bastan.</text>
+</svg>

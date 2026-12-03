@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Cadena metodológica del software</text>
+<text x="40" y="70" font-size="14" fill="#475569">Desde la necesidad hasta la operación: requisitos, diseño, construcción, pruebas y evolución.</text>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<g fill="#fff" stroke="#2563eb" stroke-width="2">
+<rect x="40" y="130" width="150" height="75" rx="12"/><rect x="210" y="130" width="150" height="75" rx="12"/><rect x="380" y="130" width="150" height="75" rx="12"/><rect x="550" y="130" width="150" height="75" rx="12"/><rect x="720" y="130" width="150" height="75" rx="12"/><rect x="890" y="130" width="150" height="75" rx="12" fill="#ecfdf5" stroke="#059669"/>
+</g>
+<g font-size="12.5" font-weight="700" fill="#1e293b" text-anchor="middle">
+<text x="115" y="160">Requisitos</text><text x="285" y="160">Diseño</text><text x="455" y="160">Construcción</text><text x="625" y="160">Pruebas</text><text x="795" y="160">Despliegue</text><text x="965" y="160">Evolución</text>
+</g>
+<path d="M190,167 L210,167 M360,167 L380,167 M530,167 L550,167 M700,167 L720,167 M870,167 L890,167" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#m)"/>
+<rect x="40" y="245" width="1020" height="75" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="270" font-size="12" fill="#9a3412"><tspan font-weight="700">Para qué sirve:</tspan> ver el software como proceso completo. <tspan font-weight="700">Error común:</tspan> tratar pruebas o mantenimiento como actividades opcionales al final.</text>
+</svg>

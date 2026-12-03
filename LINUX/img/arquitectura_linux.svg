@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Arquitectura de Linux</text>
+<text x="40" y="70" font-size="14" fill="#475569">El usuario interactúa con aplicaciones/shell; el kernel coordina hardware mediante llamadas al sistema.</text>
+<rect x="80" y="100" width="940" height="55" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="80" y="165" width="940" height="55" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="80" y="230" width="940" height="55" rx="10" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+<rect x="80" y="295" width="940" height="40" rx="10" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<g font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">
+<text x="550" y="133">Usuario / Aplicaciones / Shell</text>
+<text x="550" y="198">Llamadas al sistema (syscalls)</text>
+<text x="550" y="263">Kernel Linux (procesos, memoria, drivers, FS, red)</text>
+<text x="550" y="320">Hardware (CPU, RAM, disco, red, periféricos)</text>
+</g>
+<rect x="40" y="345" width="1020" height="0" fill="none"/>
+</svg>

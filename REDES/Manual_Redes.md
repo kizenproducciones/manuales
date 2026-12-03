@@ -1,4 +1,4 @@
-# Manual de Redes
+﻿# Manual de Redes
 
 > **Descripción:** Guía didáctica y práctica de redes, desde lo conceptual hasta el diagnóstico en Windows, Linux y Python.
 
@@ -6,7 +6,7 @@
 
 | Campo | Valor |
 |---|---|
-| **Versión** | 1.0 |
+| **Versión** | 1.2 |
 | **Fecha** | 2026-12-03 |
 | **Estado** | Vigente |
 | **Origen de datos** | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -89,11 +89,17 @@
   - [14.2 Verificación rápida de seguridad SMB](#142-verificacion-rapida-de-seguridad-smb)
   - [14.3 Script Python de diagnóstico mínimo](#143-script-python-de-diagnostico-minimo)
   - [14.4 Buenas prácticas al crear scripts](#144-buenas-practicas-al-crear-scripts)
-- [15. Chuleta rápida](#15-chuleta-rapida)
+- [15. Chuleta r?pida](#15-chuleta-r?pida)
   - [Windows](#windows)
   - [PowerShell](#powershell)
   - [Linux](#linux)
-  - [Flujo mínimo ante falla](#flujo-minimo-ante-falla)
+  - [Flujo m?nimo ante falla](#flujo-minimo-ante-falla)
+- [16. Caso de laboratorio 03_LAB_TECNICO (sanitizado)](#16-caso-de-laboratorio-03_lab_tecnico-sanitizado)
+  - [16.1 Topolog?a y segmentaci?n](#161-topolog?a-y-segmentaci?n)
+  - [16.2 Patr?n multi-adaptador](#162-patr?n-multi-adaptador)
+  - [16.3 Acceso remoto seguro (VPN/Tailscale)](#163-acceso-remoto-seguro-vpntailscale)
+  - [16.4 Evidencia y documentaci?n](#164-evidencia-y-documentaci?n)
+  - [16.5 Lecciones y buenas pr?cticas](#165-lecciones-y-buenas-pr?cticas)
 - [Control de cambios](#control-de-cambios)
 
 ---
@@ -180,6 +186,14 @@ Cliente (solicita)  --->  Red  --->  Servidor (responde)
 ---
 
 ## 3. Modelos OSI y TCP/IP
+
+![Modelos OSI y TCP/IP](./img/osi_tcpip.svg)
+
+*Cómo leer el diagrama: OSI detalla 7 capas conceptuales; TCP/IP las agrupa en 4 capas prácticas.*
+
+- **Para qué sirve:** ubicar protocolos y fallas por capa.
+- **Cuándo usarlo:** al estudiar redes o diagnosticar conectividad.
+- **Error común:** memorizar capas sin relacionarlas con protocolos reales.
 
 ### 3.1 Modelo OSI (7 capas)
 
@@ -392,6 +406,14 @@ ftp://192.168.0.41:2987
 ---
 
 ## 8. Diagnóstico en Windows
+
+![Diagnóstico de red por capas](./img/diagnostico_red.svg)
+
+*Cómo leer el diagrama: verifica primero la configuración local y avanza hacia DNS, Internet y puerto/aplicación.*
+
+- **Para qué sirve:** diagnosticar fallas de forma metódica.
+- **Cuándo usarlo:** cuando no hay red, no resuelve DNS o falla un servicio.
+- **Error común:** probar solo el navegador sin aislar la capa afectada.
 
 ### 8.1 Comandos base
 
@@ -829,14 +851,79 @@ nmap -sn 192.168.0.0/24
 
 ---
 
-*Manual regenerado a partir de fuentes originales disponibles en `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS\` (Redes_Cisco, RED-LAB-EST, Redes y Configuración y materiales curriculares relacionados). El manual anterior se usó solo como referencia de cobertura.*
+*Manual regenerado a partir de fuentes originales disponibles en `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS\` (Redes_Cisco, RED-LAB-EST, Redes y Configuraci?n, Documentacion_Red_KZ, 03_LAB_TECNICO y materiales curriculares relacionados). El manual anterior se us? solo como referencia de cobertura. Se incorporaron patrones de laboratorio sanitizados (sin credenciales ni datos sensibles).*
 
 ---
 
 
+
+## 16. Caso de laboratorio 03_LAB_TECNICO (sanitizado)
+
+> **Fuente:** `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS\03_LAB_TECNICO\` (Documentacion_Red_KZ, RED-LAB-EST/TEST-RED, cfg y diagramas).  
+> **Nota de sanitizaci?n:** se eliminaron credenciales, tokens, MAC reales, SSID/claves Wi-Fi y se anonimizaron datos sensibles.
+
+### 16.1 Topolog?a y segmentaci?n
+
+```mermaid
+flowchart LR
+    R[Router/Gateway\n192.168.10.1] --> SW[Switch/LAN]
+    SW --> S[Servidor\n192.168.10.10]
+    SW --> P[PC Programaci?n\n192.168.10.11]
+    R -. Wi-Fi .-> M[Tablet/Celular\nDHCP]
+    S --- T[Tailscale/VPN\n100.x.y.z]
+    P --- T
+    M --- T
+```
+
+- **Para qu? sirve:** visualizar roles, segmentos y rutas de acceso.
+- **Cu?ndo usarlo:** al documentar una red de laboratorio u oficina peque?a.
+- **Error com?n:** documentar solo IPs sin rol, segmento o dependencia.
+
+### 16.2 Patr?n multi-adaptador
+
+| Adaptador | Ejemplo (sanitizado) | Uso | Riesgo a controlar |
+|---|---|---|---|
+| Ethernet LAN | `192.168.10.11/24`, GW `192.168.10.1` | Red local principal | IP duplicada, gateway incorrecto |
+| Wi-Fi | `192.168.20.50/24` | Conectividad alternativa | Rutas inesperadas, doble gateway |
+| Tailscale/VPN | `100.x.y.z/32` | Acceso remoto seguro | Exposici?n de servicios, ACL |
+| vEthernet/Virtual | `172.x.x.1/20` | VMs/contenedores | Confundir con LAN f?sica |
+
+```bat
+ipconfig /all > evidencias\ipconfig_%COMPUTERNAME%.txt
+route print > evidencias\routes_%COMPUTERNAME%.txt
+arp -a > evidencias\arp_%COMPUTERNAME%.txt
+```
+
+### 16.3 Acceso remoto seguro (VPN/Tailscale)
+
+| Escenario | Ruta local | Ruta remota (overlay) | Recomendaci?n |
+|---|---|---|---|
+| Compartido SMB | `\\192.168.10.10\recurso` | `\\100.x.y.z\recurso` | Restringir por ACL/identidad |
+| FTP dispositivo m?vil | `ftp://192.168.10.41:PUERTO` | `100.x.y.z:PUERTO` | Usuario no admin, puerto no est?ndar |
+| Administraci?n | RDP/SSH local | RDP/SSH por VPN | MFA/clave, no exponer a Internet |
+
+### 16.4 Evidencia y documentaci?n
+
+| Artefacto | Formato | Valor did?ctico |
+|---|---|---|
+| Exportaci?n de config | `.txt` / ipconfig, route print | Evidencia del estado real |
+| Diagrama topol?gico | `.mermaid`, `.svg`, `.png` | Comunicaci?n visual |
+| Tabla maestra | `.csv/.xlsx/.md` | Inventario de IPs, roles y servicios |
+| Reporte de diagn?stico | `.txt` con timestamp | Trazabilidad ante incidentes |
+| Script de auditor?a | `.bat/.ps1/.sh` | Repetibilidad |
+
+### 16.5 Lecciones y buenas pr?cticas
+
+- **Sanitizar antes de compartir:** nunca publicar credenciales, SSID/claves Wi-Fi, tokens, MACs o IPs sensibles.
+- **Separar planos:** LAN local, VPN overlay, virtualizaci?n y Wi-Fi pueden coexistir; documentarlos por separado.
+- **Evidencia antes de cambiar:** capturar `ipconfig`, rutas, ping, DNS y estado de servicios.
+- **Nombres y roles:** toda IP debe tener host, rol, segmento y responsable.
+- **Scripts repetibles:** un `.bat/.ps1` de diagn?stico ahorra tiempo y estandariza evidencia.
+
+
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_redes.svg" alt="Infografía de síntesis analítica: Redes" width="100%" /></p>
+![Infografía de síntesis analítica: Redes](./img/infografia_sintesis_analitica_redes.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -845,6 +932,8 @@ nmap -sn 192.168.0.0/24
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.2 | 2026-12-03 | Integraci?n de caso de laboratorio 03_LAB_TECNICO (sanitizado): topolog?a, multi-adaptador, VPN/Tailscale, evidencia y buenas pr?cticas. |
+| 1.1 | 2026-12-03 | Mejora did?ctica: diagramas SVG de OSI/TCP-IP y diagn?stico por capas, bloques de lectura/uso/error com?n y normalizaci?n de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 > **Nota de mantenimiento y origen:** Este manual forma parte de la síntesis documental de SINTESIS. El contenido técnico se preserva y se actualiza con trazabilidad respecto a su origen en `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS`. Ante cambios sustantivos, registrar una nueva versión en esta tabla.

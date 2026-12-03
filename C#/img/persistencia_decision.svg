@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Decisión de persistencia en C#">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+      .d{fill:#fff7ed;stroke:#d97706;stroke-width:2}.box{fill:#fff;stroke:#2563eb;stroke-width:1.8}
+      .g{fill:#ecfdf5;stroke:#059669;stroke-width:1.8}
+      .lbl{font-size:13px;font-weight:700;fill:#1e293b}.txt{font-size:12px;fill:#475569}
+      .code{font-size:11.5px;font-family:Consolas,monospace;fill:#0f172a}
+      .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="420" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">¿Qué persistencia elegir en C#?</text>
+  <text x="40" y="70" class="sub">Elige por complejidad de datos, consultas, concurrencia e integridad, no por costumbre.</text>
+
+  <polygon points="170,120 250,170 170,220 90,170" class="d"/>
+  <text x="170" y="165" text-anchor="middle" class="lbl">¿Datos</text>
+  <text x="170" y="183" text-anchor="middle" class="lbl">simples?</text>
+
+  <rect x="320" y="100" width="160" height="60" rx="10" class="g"/>
+  <text x="400" y="125" text-anchor="middle" class="lbl">JSON / CSV / TXT</text>
+  <text x="400" y="145" text-anchor="middle" class="txt">Config, logs, listas simples</text>
+
+  <polygon points="400,240 480,290 400,340 320,290" class="d"/>
+  <text x="400" y="285" text-anchor="middle" class="lbl">¿Consultas/</text>
+  <text x="400" y="303" text-anchor="middle" class="lbl">relaciones?</text>
+
+  <rect x="560" y="210" width="170" height="60" rx="10" class="box"/>
+  <text x="645" y="235" text-anchor="middle" class="lbl">SQLite + ADO.NET</text>
+  <text x="645" y="255" text-anchor="middle" class="txt">Local, SQL, aprendizaje</text>
+
+  <rect x="560" y="300" width="170" height="60" rx="10" class="box"/>
+  <text x="645" y="325" text-anchor="middle" class="lbl">BD + EF Core</text>
+  <text x="645" y="345" text-anchor="middle" class="txt">App empresarial/ORM</text>
+
+  <path d="M250,155 L320,130" class="arr"/><text x="265" y="132" class="txt">Sí</text>
+  <path d="M210,205 L360,255" class="arr"/><text x="250" y="245" class="txt">No / crece</text>
+  <path d="M480,275 L560,240" class="arr"/><text x="500" y="252" class="txt">Local</text>
+  <path d="M480,305 L560,330" class="arr"/><text x="500" y="332" class="txt">Multiusuario</text>
+
+  <rect x="780" y="100" width="280" height="260" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="800" y="128" class="lbl">Buenas prácticas</text>
+  <text x="800" y="154" class="txt">• <tspan class="code">UTF-8</tspan> y rutas con <tspan class="code">Path.Combine</tspan></text>
+  <text x="800" y="178" class="txt">• <tspan class="code">using</tspan> para streams/conexiones</text>
+  <text x="800" y="202" class="txt">• Validar antes de guardar y al cargar</text>
+  <text x="800" y="226" class="txt">• SQL parametrizado, nunca concatenar</text>
+  <text x="800" y="250" class="txt">• Manejar <tspan class="code">IOException/JsonException</tspan></text>
+  <text x="800" y="274" class="txt">• Separar UI/lógica/acceso a datos</text>
+  <text x="800" y="308" class="txt"><tspan font-weight="700">Error común:</tspan> usar CSV/JSON para</text>
+  <text x="800" y="326" class="txt">datos relacionales con concurrencia.</text>
+</svg>

@@ -1,4 +1,4 @@
-# Manual de Git y GitHub
+﻿# Manual de Git y GitHub
 
 > **Descripción:** Manual normalizado con formato profesional para consulta y mantenimiento.
 >
@@ -40,6 +40,14 @@
 
 ## 1. Conceptos clave
 
+![Flujo básico de Git](./img/flujo_git_basico.svg)
+
+*Cómo leer el diagrama: los archivos pasan de tu carpeta de trabajo a staging, luego al commit local y finalmente al remoto.*
+
+- **Para qué sirve:** entender el estado de los cambios antes de confirmar o subir.
+- **Cuándo usarlo:** en cada ciclo de trabajo diario con Git.
+- **Error común:** confundir `add`, `commit` y `push`.
+
 | Concepto | Significado |
 |---|---|
 | **Git** | Sistema de control de versiones distribuido. Registra el historial de cambios de un proyecto. |
@@ -54,6 +62,14 @@
 | **Pull Request (PR)** | Solicitud para revisar y fusionar cambios en una plataforma como GitHub. |
 
 ### Flujo mental
+
+![Ramas y merge](./img/ramas_merge.svg)
+
+*Cómo leer el diagrama: la rama feature nace desde main, recibe commits y se integra mediante merge/PR.*
+
+- **Para qué sirve:** trabajar en paralelo sin romper la rama principal.
+- **Cuándo usarlo:** para cada nueva función, corrección o experimento.
+- **Error común:** no resolver conflictos con cuidado o no probar antes del merge.
 
 ```text
 Working Directory -> git add -> Staging Area -> git commit -> Repositorio local -> git push -> Remoto
@@ -556,7 +572,7 @@ Referencia de cobertura (no copiada por daño de codificación previo):
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_git.svg" alt="Infografía de síntesis analítica: Git y Control de Versiones" width="100%" /></p>
+![Infografía de síntesis analítica: Git y Control de Versiones](./img/infografia_sintesis_analitica_git.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -565,6 +581,7 @@ Referencia de cobertura (no copiada por daño de codificación previo):
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de flujo Git y ramas/merge, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen

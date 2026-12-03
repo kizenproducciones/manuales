@@ -1,4 +1,4 @@
-# Manual de Código Limpio y Construcción de Software
+﻿# Manual de Código Limpio y Construcción de Software
 
 > Síntesis didáctica y profesional de principios y prácticas para escribir, leer, mantener y refactorizar software limpio, basada en Clean Code (Robert C. Martin) y Code Complete (Steve C. McConnell).
 >
@@ -6,7 +6,7 @@
 > 
 > | Campo | Valor |
 > |---|---|
-> | Versión | 1.0 |
+> | Versión | 1.1 |
 > | Fecha | 2026-12-03 |
 > | Estado | Vigente |
 > | Origen de datos | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -91,6 +91,14 @@
 ## 1. Por qué importa el código limpio
 
 El código se lee muchas más veces de lo que se escribe. Lo que parece un ahorro al escribir código descuidado se convierte después en costo de comprensión, depuración, modificación y riesgo.
+
+![Código limpio vs deuda técnica](./img/deuda_tecnica_calidad.svg)
+
+*Cómo leer el diagrama: compara dos caminos. El código descuidado acelera al inicio pero acumula deuda técnica; el código limpio mantiene velocidad sostenible.*
+
+- **Para qué sirve:** justificar por qué la calidad interna importa en el negocio y en el equipo.
+- **Cuándo usarlo:** al evaluar atajos, refactorización o estándares de calidad.
+- **Error común:** creer que "después lo arreglo" sin pruebas ni tiempo asignado; la deuda se multiplica.
 
 ### Aportes de Clean Code
 
@@ -184,6 +192,14 @@ decimal CalcularTotalConImpuesto(decimal subtotal, decimal tasaImpuesto) { ... }
 ## 4. Funciones y rutinas
 
 Tanto Clean Code como Code Complete coinciden: las funciones/rutinas deben ser pequeñas, comprensibles y con propósito claro.
+
+![Anatomía de una función limpia](./img/funcion_limpia.svg)
+
+*Cómo leer el diagrama: contrasta una función enfocada con una confusa. Observa nombre, cantidad de argumentos, responsabilidad y efectos secundarios.*
+
+- **Para qué sirve:** diseñar funciones/rutinas fáciles de leer, probar y reutilizar.
+- **Cuándo usarlo:** al crear o refactorizar lógica con muchos parámetros, ramas o efectos secundarios.
+- **Error común:** usar flags booleanos o funciones que hacen "de todo" en lugar de extraer responsabilidades.
 
 ### Clean Code: funciones
 
@@ -323,6 +339,14 @@ McConnell recomienda pensar en **Tipos de Datos Abstractos (ADT)**: una colecci�
 
 ## 8. Manejo de errores y programación defensiva
 
+![Manejo de errores y programación defensiva](./img/manejo_errores_defensivo.svg)
+
+*Cómo leer el diagrama: valida en las fronteras externas, trabaja con datos confiables dentro y maneja fallos con contexto claro.*
+
+- **Para qué sirve:** diseñar un comportamiento robusto ante entradas inválidas y fallos.
+- **Cuándo usarlo:** en APIs, formularios, lectura de archivos, red, BD y reglas de negocio.
+- **Error común:** capturar excepciones y silenciarlas, o devolver `null` sin contrato claro.
+
 ### Clean Code: errores
 
 - **Usar excepciones** en lugar de códigos de retorno cuando el lenguaje lo permita.
@@ -356,6 +380,14 @@ McConnell trata la defensa como diseño consciente ante entradas inválidas, est
 ---
 
 ## 9. Pruebas, TDD y refactorización
+
+![Ciclo TDD: Red-Green-Refactor](./img/tdd_red_green_refactor.svg)
+
+*Cómo leer el diagrama: primero una prueba falla (Red), luego se implementa lo mínimo para pasar (Green), y finalmente se mejora el diseño sin cambiar comportamiento (Refactor).*
+
+- **Para qué sirve:** desarrollar con retroalimentación rápida y red de seguridad.
+- **Cuándo usarlo:** al agregar comportamiento nuevo o corregir defectos con prueba que lo reproduzca.
+- **Error común:** refactorizar sin pruebas; sin verificación, el cambio puede romper comportamiento.
 
 ### Clean Code: pruebas limpias
 
@@ -549,7 +581,7 @@ Los *code smells* son señales de que el diseño puede estar deteriorándose. No
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_codigo.svg" alt="Infografía de síntesis analítica: Buenas Prácticas de Código" width="100%" /></p>
+![Infografía de síntesis analítica: Buenas Prácticas de Código](./img/infografia_sintesis_analitica_codigo.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -558,6 +590,7 @@ Los *code smells* son señales de que el diseño puede estar deteriorándose. No
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica visual: diagramas SVG (deuda técnica, función limpia, manejo defensivo de errores, TDD), bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen

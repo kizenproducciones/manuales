@@ -1,4 +1,4 @@
-# Manual SQL — Síntesis Didáctica y Práctica
+﻿# Manual SQL — Síntesis Didáctica y Práctica
 
 Manual de referencia y práctica para SQL en Oracle, con fundamentos, consultas, modelamiento, DDL/DML y transacciones.
 
@@ -204,6 +204,14 @@ DESC empleados;
 ---
 
 ## 3. Fundamentos de SELECT
+
+![Flujo de una consulta SELECT](./img/flujo_select_sql.svg)
+
+*Cómo leer el diagrama: organiza mentalmente la consulta por cláusulas; esto ayuda a evitar errores lógicos.*
+
+- **Para qué sirve:** escribir consultas SQL correctas y legibles.
+- **Cuándo usarlo:** al construir consultas con filtros, agrupaciones u orden.
+- **Error común:** confundir el orden de escritura con el orden lógico de procesamiento.
 
 ### 3.1 Ecosistema y reglas de sintaxis
 
@@ -674,6 +682,14 @@ FROM empleados;
 ---
 
 ## 10. Unión de tablas (JOIN)
+
+![JOINs en SQL](./img/join_visual.svg)
+
+*Cómo leer el diagrama: los círculos representan tablas; el tipo de JOIN decide qué filas se conservan.*
+
+- **Para qué sirve:** combinar datos relacionados entre tablas.
+- **Cuándo usarlo:** al consultar entidades relacionadas por claves.
+- **Error común:** olvidar la condición `ON` o no entender la diferencia entre INNER y LEFT JOIN.
 
 Los JOIN combinan filas relacionadas de varias tablas. **Regla de oro:** evita el producto cartesiano incluyendo una condición de unión válida.
 
@@ -1357,7 +1373,7 @@ ROLLBACK TO p1;
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_sql.svg" alt="Infografía de síntesis analítica: SQL / Bases de Datos" width="100%" /></p>
+![Infografía de síntesis analítica: SQL / Bases de Datos](./img/infografia_sintesis_analitica_sql.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -1366,6 +1382,7 @@ ROLLBACK TO p1;
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de flujo SELECT y JOINs, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 > **Nota de mantenimiento:** Este manual conserva el contenido técnico original, con mejoras de formato, navegación y trazabilidad. Origen de datos: `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS`. Conservar rutas y nombres de scripts referenciados en `scripts/`.

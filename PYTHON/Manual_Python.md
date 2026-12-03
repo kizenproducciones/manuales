@@ -1,4 +1,4 @@
-# Manual Python — Síntesis Didáctica y Práctica
+﻿# Manual Python — Síntesis Didáctica y Práctica
 
 > Síntesis didáctica y práctica de fundamentos de Python, control de flujo, estructuras de datos, algoritmos básicos y el mini-proyecto GPS/QR, consolidada desde materiales de Algoritmos y Programación (Semestre 1).
 >
@@ -6,7 +6,7 @@
 > 
 > | Campo | Valor |
 > |---|---|
-> | Versión | 1.0 |
+> | Versión | 1.1 |
 > | Fecha | 2026-12-03 |
 > | Estado | Vigente |
 > | Origen de datos | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -152,6 +152,14 @@ Proyecto_GPS_QR/           main.py, crea_qr.py, lee_qr.py, graba_ubicacion.py, c
 ---
 
 ## 2. Qué es Python y cómo ejecutarlo
+
+![Flujo de ejecución y aprendizaje en Python](./img/flujo_python.svg)
+
+*Cómo leer el diagrama: avanza de fundamentos a proyectos; cada capa se apoya en la anterior.*
+
+- **Para qué sirve:** orientar el estudio y la práctica.
+- **Cuándo usarlo:** al iniciar o planificar el recorrido de aprendizaje.
+- **Error común:** copiar código avanzado sin entender lo básico.
 
 ### 2.1 Características clave
 
@@ -998,6 +1006,14 @@ En entornos reales, no hardcodear credenciales; usar variables de entorno o arch
 
 ## 15. Persistencia de datos en Python
 
+![Persistencia en Python](./img/persistencia_python.svg)
+
+*Cómo leer el diagrama: compara formatos según estructura y necesidad de consulta.*
+
+- **Para qué sirve:** elegir el formato correcto de almacenamiento.
+- **Cuándo usarlo:** al guardar datos, configuraciones o resultados.
+- **Error común:** elegir formato por comodidad y no por el tipo de dato/consulta.
+
 ![Infografía: persistencia en Python](./img/infografia_persistencia_python.svg)
 
 *Infografía didáctica: opciones de persistencia en Python y criterios de selección.*
@@ -1348,7 +1364,7 @@ def suma(a, b):
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_python.svg" alt="Infografía de síntesis analítica: Python y Persistencia" width="100%" /></p>
+![Infografía de síntesis analítica: Python y Persistencia](./img/infografia_sintesis_analitica_python.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 

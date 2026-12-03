@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="400" viewBox="0 0 1100 400" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Manejo de errores y programación defensiva">
+  <defs><style>
+    .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+    .box{fill:#fff;stroke:#2563eb;stroke-width:1.8}.g{fill:#ecfdf5;stroke:#059669;stroke-width:1.8}
+    .w{fill:#fff7ed;stroke:#d97706;stroke-width:1.8}.lbl{font-size:13px;font-weight:700;fill:#1e293b}
+    .txt{font-size:12px;fill:#475569}.code{font-size:11.5px;font-family:Consolas,monospace;fill:#0f172a}
+    .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+  </style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+  <rect width="1100" height="400" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Manejo de errores y programación defensiva</text>
+  <text x="40" y="70" class="sub">Valida en fronteras, protege invariantes dentro, falla de forma segura y da contexto útil.</text>
+  <rect x="40" y="110" width="200" height="80" rx="12" class="w"/><text x="140" y="140" text-anchor="middle" class="lbl">Entrada externa</text><text x="140" y="162" text-anchor="middle" class="txt">Usuario, API, archivo,</text><text x="140" y="178" text-anchor="middle" class="txt">red, formulario</text>
+  <rect x="280" y="110" width="200" height="80" rx="12" class="box"/><text x="380" y="140" text-anchor="middle" class="lbl">Barricada / Validar</text><text x="380" y="162" text-anchor="middle" class="txt">Sanear, rechazar,</text><text x="380" y="178" text-anchor="middle" class="txt">contrato claro</text>
+  <rect x="520" y="110" width="200" height="80" rx="12" class="g"/><text x="620" y="140" text-anchor="middle" class="lbl">Lógica interna</text><text x="620" y="162" text-anchor="middle" class="txt">Datos confiables,</text><text x="620" y="178" text-anchor="middle" class="txt">invariantes/aserciones</text>
+  <rect x="760" y="110" width="300" height="80" rx="12" class="box"/><text x="910" y="140" text-anchor="middle" class="lbl">Si falla: manejar con contexto</text><text x="910" y="162" text-anchor="middle" class="txt">Excepción específica, log útil,</text><text x="910" y="178" text-anchor="middle" class="txt">recuperar o fallar seguro</text>
+  <path d="M240,150 L280,150" class="arr"/><path d="M480,150 L520,150" class="arr"/><path d="M720,150 L760,150" class="arr"/>
+  <rect x="40" y="230" width="500" height="130" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="60" y="256" class="lbl">Buenas prácticas</text>
+  <text x="60" y="280" class="txt">• Usar excepciones en vez de códigos de error confusos.</text>
+  <text x="60" y="300" class="txt">• No devolver/pasar <tspan class="code">null</tspan> sin contrato claro.</text>
+  <text x="60" y="320" class="txt">• Incluir contexto: operación, dato relevante, causa.</text>
+  <text x="60" y="340" class="txt">• Distinguir error esperado del dominio vs fallo irrecuperable.</text>
+  <rect x="560" y="230" width="500" height="130" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="580" y="256" class="lbl" fill="#9a3412">Errores comunes</text>
+  <text x="580" y="280" class="txt">• Capturar excepción y silenciarla (<tspan class="code">catch {}</tspan>).</text>
+  <text x="580" y="300" class="txt">• Validar todo en todas partes o no validar nada.</text>
+  <text x="580" y="320" class="txt">• Mensajes de error sin contexto para depurar.</text>
+  <text x="580" y="340" class="txt">• Usar excepciones para control de flujo normal.</text>
+</svg>

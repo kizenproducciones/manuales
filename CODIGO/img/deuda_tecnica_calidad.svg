@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Código limpio vs deuda técnica">
+  <defs><style>
+    .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+    .box{fill:#fff;stroke:#2563eb;stroke-width:2}.bad{fill:#fef2f2;stroke:#dc2626;stroke-width:2}
+    .good{fill:#ecfdf5;stroke:#059669;stroke-width:2}.lbl{font-size:14px;font-weight:700;fill:#1e293b}
+    .txt{font-size:12px;fill:#475569}.arr{stroke:#334155;stroke-width:2.5;fill:none;marker-end:url(#m)}
+  </style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+  <rect width="1100" height="380" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Código limpio vs deuda técnica</text>
+  <text x="40" y="70" class="sub">La calidad del código afecta la velocidad del equipo a largo plazo: lo "rápido y sucio" se paga después.</text>
+  <rect x="40" y="110" width="230" height="80" rx="12" class="bad"/><text x="155" y="140" text-anchor="middle" class="lbl">Código descuidado</text><text x="155" y="162" text-anchor="middle" class="txt">Nombres malos, duplicación,</text><text x="155" y="178" text-anchor="middle" class="txt">sin pruebas</text>
+  <rect x="310" y="110" width="230" height="80" rx="12" class="bad"/><text x="425" y="140" text-anchor="middle" class="lbl">Más deuda técnica</text><text x="425" y="162" text-anchor="middle" class="txt">Difícil entender/cambiar,</text><text x="425" y="178" text-anchor="middle" class="txt">más defectos</text>
+  <rect x="580" y="110" width="230" height="80" rx="12" class="bad"/><text x="695" y="140" text-anchor="middle" class="lbl">Velocidad cae</text><text x="695" y="162" text-anchor="middle" class="txt">Cada cambio cuesta más,</text><text x="695" y="178" text-anchor="middle" class="txt">miedo a refactorizar</text>
+  <path d="M270,150 L310,150" class="arr"/><path d="M540,150 L580,150" class="arr"/>
+  <rect x="40" y="230" width="230" height="80" rx="12" class="good"/><text x="155" y="260" text-anchor="middle" class="lbl">Código limpio</text><text x="155" y="282" text-anchor="middle" class="txt">Claro, simple, probado,</text><text x="155" y="298" text-anchor="middle" class="txt">convenciones consistentes</text>
+  <rect x="310" y="230" width="230" height="80" rx="12" class="good"/><text x="425" y="260" text-anchor="middle" class="lbl">Cambio seguro</text><text x="425" y="282" text-anchor="middle" class="txt">Refactorización y pruebas</text><text x="425" y="298" text-anchor="middle" class="txt">dan confianza</text>
+  <rect x="580" y="230" width="230" height="80" rx="12" class="good"/><text x="695" y="260" text-anchor="middle" class="lbl">Velocidad sostenible</text><text x="695" y="282" text-anchor="middle" class="txt">Menos regresiones,</text><text x="695" y="298" text-anchor="middle" class="txt">mejor colaboración</text>
+  <path d="M270,270 L310,270" class="arr"/><path d="M540,270 L580,270" class="arr"/>
+  <rect x="850" y="140" width="210" height="140" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <text x="870" y="168" class="lbl">Regla del Boy Scout</text>
+  <text x="870" y="194" class="txt">"Deja el código un poco</text><text x="870" y="212" class="txt">mejor de como lo encontraste."</text>
+  <text x="870" y="242" class="txt"><tspan font-weight="700">Error común:</tspan></text><text x="870" y="260" class="txt">justificar el desorden por</text><text x="870" y="278" class="txt">la presión de plazo.</text>
+</svg>

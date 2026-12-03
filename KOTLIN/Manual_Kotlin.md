@@ -1,4 +1,4 @@
-# Manual Kotlin — Síntesis Didáctica y Práctica
+﻿# Manual Kotlin — Síntesis Didáctica y Práctica
 
 > **Descripción:** Manual normalizado con formato profesional para consulta y mantenimiento.
 >
@@ -136,6 +136,14 @@ import android.widget.Button
 ---
 
 ## 4. Variables, tipos y null safety
+
+![Kotlin Null Safety](./img/null_safety_kotlin.svg)
+
+*Cómo leer el diagrama: compara tipos no nulos, anulables y operadores seguros (`?.`, `?:`, `!!`).*
+
+- **Para qué sirve:** evitar errores de nulidad en compilación y runtime.
+- **Cuándo usarlo:** al modelar datos, recibir API responses o trabajar con Java interop.
+- **Error común:** usar `!!` sin validar que el valor realmente existe.
 
 ### 4.1 `val` y `var`
 
@@ -651,6 +659,14 @@ if (nombre.isEmpty() || edad == null) {
 
 ## 11. Consumo de APIs con Retrofit y corrutinas
 
+![Retrofit y corrutinas en Kotlin](./img/retrofit_corrutinas.svg)
+
+*Cómo leer el diagrama: la UI dispara una corrutina, Retrofit ejecuta la llamada y el resultado vuelve como estado a la UI.*
+
+- **Para qué sirve:** integrar APIs de forma asíncrona y legible.
+- **Cuándo usarlo:** en apps Android/cliente que consumen servicios REST.
+- **Error común:** bloquear el hilo principal o no manejar estados de carga/error.
+
 En TNT aparece un patrón común: **data class + interfaz Retrofit + cliente Retrofit + llamadas suspend + corrutinas**.
 
 ### 11.1 Modelo (data class)
@@ -1091,7 +1107,7 @@ db.insert("persona", null, values)
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_kotlin.svg" alt="Infografía de síntesis analítica: Kotlin / Android / Persistencia" width="100%" /></p>
+![Infografía de síntesis analítica: Kotlin / Android / Persistencia](./img/infografia_sintesis_analitica_kotlin.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 

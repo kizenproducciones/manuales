@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Mapa de técnicas de levantamiento de información">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.5}
+      .h{font-size:16px;font-weight:700}
+      .lbl{font-size:14px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12.5px;fill:#475569}
+      .small{font-size:11.5px;fill:#64748b}
+    </style>
+  </defs>
+  <rect width="1100" height="520" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Mapa de técnicas de levantamiento</text>
+  <text x="40" y="70" class="sub">Elige la técnica según objetivo, disponibilidad de personas, dispersión y tipo de evidencia requerida.</text>
+
+  <rect x="40" y="100" width="500" height="360" rx="14" class="panel"/>
+  <rect x="40" y="100" width="500" height="44" rx="14" fill="#dbeafe"/>
+  <text x="60" y="128" class="h" fill="#1d4ed8">Métodos interactivos</text>
+  <text x="350" y="128" class="small" fill="#1d4ed8">Conversación directa</text>
+
+  <rect x="65" y="165" width="450" height="80" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="85" y="190" class="lbl">Entrevista</text>
+  <text x="85" y="210" class="txt">Cuándo: profundizar en objetivos, dolor, reglas y excepciones.</text>
+  <text x="85" y="228" class="txt">Aporta: detalle cualitativo. Riesgo: sesgo o respuestas incompletas.</text>
+
+  <rect x="65" y="260" width="450" height="80" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="85" y="285" class="lbl">JAD / Taller</text>
+  <text x="85" y="305" class="txt">Cuándo: hay conflicto entre áreas o se necesita consenso rápido.</text>
+  <text x="85" y="323" class="txt">Aporta: decisiones compartidas. Riesgo: mala preparación o falta de tiempo.</text>
+
+  <rect x="65" y="355" width="450" height="80" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="85" y="380" class="lbl">Encuesta</text>
+  <text x="85" y="400" class="txt">Cuándo: muchos participantes o dispersión geográfica.</text>
+  <text x="85" y="418" class="txt">Aporta: datos comparables. Riesgo: preguntas mal diseñadas.</text>
+
+  <rect x="560" y="100" width="500" height="360" rx="14" class="panel"/>
+  <rect x="560" y="100" width="500" height="44" rx="14" fill="#dcfce7"/>
+  <text x="580" y="128" class="h" fill="#166534">Métodos discretos</text>
+  <text x="870" y="128" class="small" fill="#166534">Evidencia/observación</text>
+
+  <rect x="585" y="165" width="450" height="80" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="605" y="190" class="lbl">Muestreo</text>
+  <text x="605" y="210" class="txt">Cuándo: hay mucho volumen y se necesita inferir patrones.</text>
+  <text x="605" y="228" class="txt">Aporta: eficiencia. Riesgo: sesgo si la muestra no es representativa.</text>
+
+  <rect x="585" y="260" width="450" height="80" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="605" y="285" class="lbl">Investigación documental</text>
+  <text x="605" y="305" class="txt">Cuándo: existen formularios, reportes, normas, correos o sistemas.</text>
+  <text x="605" y="323" class="txt">Aporta: evidencia objetiva. Riesgo: documentación desactualizada.</text>
+
+  <rect x="585" y="355" width="450" height="80" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="605" y="380" class="lbl">Observación</text>
+  <text x="605" y="400" class="txt">Cuándo: se quiere ver el trabajo real, no solo lo declarado.</text>
+  <text x="605" y="418" class="txt">Aporta: contraste as-is. Riesgo: alterar la conducta observada.</text>
+
+  <rect x="40" y="475" width="1020" height="30" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="60" y="495" class="txt" fill="#9a3412"><tspan font-weight="700">Buena práctica:</tspan> combinar técnicas (triangulación). Ej.: entrevista + documento + observación para confirmar un requisito.</text>
+</svg>

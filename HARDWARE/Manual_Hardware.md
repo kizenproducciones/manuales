@@ -1,4 +1,4 @@
-# Manual de Hardware y Arquitectura de Computadores
+﻿# Manual de Hardware y Arquitectura de Computadores
 
 > **Descripción:** Referencia didáctica y práctica sobre componentes, ensamblaje, mantenimiento y diagnóstico de hardware de computadores.
 
@@ -6,7 +6,7 @@
 
 | Campo | Valor |
 |---|---|
-| **Versión** | 1.0 |
+| **Versión** | 1.2 |
 | **Fecha** | 2026-12-03 |
 | **Estado** | Vigente |
 | **Origen de datos** | `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS` |
@@ -79,12 +79,25 @@
   - [11.2 Troubleshooting básico](#112-troubleshooting-basico)
   - [11.3 Protección eléctrica](#113-proteccion-electrica)
   - [11.4 Eliminación segura](#114-eliminacion-segura)
-- [12. Chuleta rápida](#12-chuleta-rapida)
+- [12. Chuleta r?pida](#12-chuleta-r?pida)
+- [13. Evidencia de laboratorio y diagn?stico t?cnico (03_LAB_TECNICO)](#13-evidencia-de-laboratorio-y-diagn?stico-t?cnico-03_lab_tecnico)
+  - [13.1 Captura de evidencia](#131-captura-de-evidencia)
+  - [13.2 Flujo de diagn?stico en laboratorio](#132-flujo-de-diagn?stico-en-laboratorio)
+  - [13.3 Inventario y reporte t?cnico](#133-inventario-y-reporte-t?cnico)
+  - [13.4 Buenas pr?cticas y sanitizaci?n](#134-buenas-pr?cticas-y-sanitizaci?n)
 - [Control de cambios](#control-de-cambios)
 
 ---
 
 ## 1. Conceptos y componentes básicos
+
+![Flujo básico de un computador](./img/flujo_computador.svg)
+
+*Cómo leer el diagrama: los datos entran, la CPU/RAM los procesan, se almacenan y se entregan como salida.*
+
+- **Para qué sirve:** entender la función de cada componente antes de armar o diagnosticar.
+- **Cuándo usarlo:** al estudiar arquitectura o identificar cuellos de botella.
+- **Error común:** confundir memoria RAM con disco/SSD.
 
 ### 1.1 Hardware, firmware y software
 
@@ -142,6 +155,14 @@ Entrada ──> CPU / Procesamiento <──> Memoria RAM <──> Almacenamiento
 ---
 
 ## 2. Seguridad y prevención ESD
+
+![Diagnóstico básico de hardware](./img/diagnostico_hardware.svg)
+
+*Cómo leer el diagrama: avanza desde el síntoma hasta la causa, cambiando una variable a la vez.*
+
+- **Para qué sirve:** diagnosticar fallas de forma ordenada y segura.
+- **Cuándo usarlo:** ante equipos que no encienden, reinician o fallan intermitentemente.
+- **Error común:** manipular hardware sin prevenir ESD o sin desconectar energía.
 
 ### 2.1 Seguridad eléctrica
 
@@ -696,9 +717,76 @@ El **gabinete** aloja y protege componentes, facilita el montaje y organiza el f
 ---
 
 
+
+## 13. Evidencia de laboratorio y diagn?stico t?cnico (03_LAB_TECNICO)
+
+> **Fuente:** `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS\03_LAB_TECNICO\` (RED-LAB-EST/TEST-RED, scripts de diagn?stico y reportes de laboratorio).  
+> **Nota de sanitizaci?n:** no incluir credenciales, seriales sensibles, licencias ni datos personales en evidencias compartidas.
+
+### 13.1 Captura de evidencia
+
+Antes de intervenir hardware, captura el estado base del equipo. Esto permite comparar antes/despu?s y evita diagn?sticos por suposici?n.
+
+```bat
+:: Evidencia base Windows (ejecutar como usuario con permisos adecuados)
+systeminfo > evidencias\%COMPUTERNAME%_systeminfo.txt
+wmic cpu get Name,NumberOfCores,NumberOfLogicalProcessors > evidencias\%COMPUTERNAME%_cpu.txt
+wmic memorychip get Capacity,Speed,Manufacturer,PartNumber > evidencias\%COMPUTERNAME%_ram.txt
+wmic diskdrive get Model,Size,Status > evidencias\%COMPUTERNAME%_discos.txt
+ipconfig /all > evidencias\%COMPUTERNAME%_red.txt
+```
+
+| Evidencia | Para qu? sirve | Cu?ndo capturar |
+|---|---|---|
+| `systeminfo` | SO, BIOS/UEFI, RAM instalada, hotfixes | Inicio y cierre |
+| CPU/RAM/disco (WMIC/PowerShell) | Inventario hardware r?pido | Recepci?n, upgrades |
+| `ipconfig /all` | Estado de red del equipo | Fallas de conectividad |
+| Fotos/etiquetas | Estado f?sico, cableado, puertos | Antes de desarme |
+| Reporte con timestamp | Trazabilidad | Siempre |
+
+### 13.2 Flujo de diagn?stico en laboratorio
+
+```text
+S?ntoma reportado
+  -> Capturar evidencia base (sin cambiar nada)
+  -> Inspecci?n visual/seguridad (energ?a, ESD, cables)
+  -> Aislar subsistema (energ?a, POST, RAM, disco, temperatura, red)
+  -> Probar una variable a la vez
+  -> Reemplazar con pieza conocida buena (si aplica)
+  -> Verificar soluci?n y documentar
+```
+
+- **Para qu? sirve:** evitar cambios aleatorios que ocultan la causa real.
+- **Cu?ndo usarlo:** ante no enciende, reinicios, lentitud, sobrecalentamiento, fallas de disco/red.
+- **Error com?n:** cambiar varias piezas a la vez sin evidencia previa.
+
+### 13.3 Inventario y reporte t?cnico
+
+| Campo | Ejemplo |
+|---|---|
+| ID equipo | LAB-PC-01 |
+| Fecha/hora | 2026-12-03 10:30 |
+| T?cnico | Nombre |
+| S?ntoma | No inicia SO |
+| Evidencia capturada | systeminfo, foto POST, beep code |
+| Pruebas realizadas | RAM reseat, prueba con m?dulo conocido bueno |
+| Causa probable/confirmada | M?dulo RAM defectuoso |
+| Acci?n | Reemplazo de RAM |
+| Verificaci?n | POST OK, SO inicia, memtest OK |
+| Pendientes/riesgos | Respaldar datos, monitorear temperatura |
+
+### 13.4 Buenas pr?cticas y sanitizaci?n
+
+- **ESD y energ?a:** desconectar, descargar est?tica, usar pulsera si disponible.
+- **Una variable a la vez:** cada cambio debe tener resultado observado.
+- **Evidencia con nombre consistente:** `AAAAMMDD_HHMM_EQUIPO_tipo.txt`.
+- **Sanitizar reportes:** eliminar claves, licencias, datos personales y rutas sensibles antes de compartir.
+- **Separar evidencia de conclusiones:** primero datos observados, luego hip?tesis y acci?n.
+
+
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_hardware.svg" alt="Infografía de síntesis analítica: Hardware" width="100%" /></p>
+![Infografía de síntesis analítica: Hardware](./img/infografia_sintesis_analitica_hardware.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -707,6 +795,8 @@ El **gabinete** aloja y protege componentes, facilita el montaje y organiza el f
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.2 | 2026-12-03 | Integraci?n de evidencia de laboratorio 03_LAB_TECNICO (sanitizada): captura de evidencia, flujo de diagn?stico, inventario/reporte y buenas pr?cticas. |
+| 1.1 | 2026-12-03 | Mejora did?ctica: diagramas SVG de flujo del computador y diagn?stico b?sico, bloques de lectura/uso/error com?n y normalizaci?n de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 > **Nota de mantenimiento y origen:** Este manual forma parte de la síntesis documental de SINTESIS. El contenido técnico se preserva y se actualiza con trazabilidad respecto a su origen en `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS`. Ante cambios sustantivos, registrar una nueva versión en esta tabla.

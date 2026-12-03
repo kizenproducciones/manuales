@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Ejemplo de diagrama de casos de uso">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}
+      .sub{font-size:14px;fill:#475569}
+      .lbl{font-size:14px;font-weight:700;fill:#1e293b}
+      .txt{font-size:12.5px;fill:#334155}
+      .small{font-size:11.5px;fill:#64748b}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker>
+    <marker id="open" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="none" stroke="#475569" stroke-width="1.2"/></marker>
+  </defs>
+  <rect width="1100" height="520" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">Ejemplo: diagrama de casos de uso</text>
+  <text x="40" y="70" class="sub">Caso guía: Sistema de Registro de Solicitudes de Soporte. Muestra actores, límite del sistema y relaciones include/extend.</text>
+
+  <!-- System boundary -->
+  <rect x="280" y="100" width="560" height="360" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="560" y="130" text-anchor="middle" class="lbl" fill="#2563eb">Sistema de Solicitudes de Soporte</text>
+
+  <!-- Use cases -->
+  <ellipse cx="560" cy="190" rx="145" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="560" y="195" text-anchor="middle" class="txt">Registrar solicitud</text>
+
+  <ellipse cx="560" cy="280" rx="145" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="560" y="285" text-anchor="middle" class="txt">Consultar estado</text>
+
+  <ellipse cx="560" cy="370" rx="145" ry="34" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="560" y="375" text-anchor="middle" class="txt">Resolver solicitud</text>
+
+  <ellipse cx="760" cy="190" rx="95" ry="30" fill="#f0fdf4" stroke="#059669" stroke-width="1.8"/>
+  <text x="760" y="195" text-anchor="middle" class="txt">Autenticarse</text>
+
+  <ellipse cx="760" cy="340" rx="100" ry="30" fill="#fff7ed" stroke="#d97706" stroke-width="1.8"/>
+  <text x="760" y="345" text-anchor="middle" class="txt">Adjuntar evidencia</text>
+
+  <!-- Actors -->
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <circle cx="110" cy="210" r="22"/><line x1="110" y1="232" x2="110" y2="285"/><line x1="75" y1="250" x2="145" y2="250"/><line x1="110" y1="285" x2="85" y2="330"/><line x1="110" y1="285" x2="135" y2="330"/>
+  </g>
+  <text x="110" y="355" text-anchor="middle" class="lbl">Usuario</text>
+  <text x="110" y="372" text-anchor="middle" class="small">Actor primario</text>
+
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <circle cx="990" cy="300" r="22"/><line x1="990" y1="322" x2="990" y2="375"/><line x1="955" y1="340" x2="1025" y2="340"/><line x1="990" y1="375" x2="965" y2="420"/><line x1="990" y1="375" x2="1015" y2="420"/>
+  </g>
+  <text x="990" y="445" text-anchor="middle" class="lbl">Técnico</text>
+  <text x="990" y="462" text-anchor="middle" class="small">Actor primario</text>
+
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <circle cx="990" cy="150" r="18"/><line x1="990" y1="168" x2="990" y2="210"/><line x1="965" y1="183" x2="1015" y2="183"/><line x1="990" y1="210" x2="972" y2="240"/><line x1="990" y1="210" x2="1008" y2="240"/>
+  </g>
+  <text x="990" y="258" text-anchor="middle" class="small">Correo/Sistema</text>
+  <text x="990" y="272" text-anchor="middle" class="small">Actor secundario</text>
+
+  <!-- Associations -->
+  <line x1="145" y1="255" x2="415" y2="195" stroke="#475569" stroke-width="1.8"/>
+  <line x1="145" y1="270" x2="415" y2="280" stroke="#475569" stroke-width="1.8"/>
+  <line x1="955" y1="345" x2="705" y2="365" stroke="#475569" stroke-width="1.8"/>
+  <line x1="955" y1="330" x2="705" y2="285" stroke="#475569" stroke-width="1.8"/>
+
+  <!-- include/extend -->
+  <line x1="690" y1="190" x2="670" y2="190" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#open)"/>
+  <text x="700" y="175" class="small" fill="#059669">«include»</text>
+  <line x1="690" y1="280" x2="665" y2="250" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#open)"/>
+  <text x="690" y="255" class="small" fill="#059669">«include»</text>
+
+  <line x1="660" y1="340" x2="640" y2="225" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#open)"/>
+  <text x="665" y="310" class="small" fill="#d97706">«extend»</text>
+
+  <rect x="40" y="470" width="1020" height="34" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="60" y="492" class="small" fill="#9a3412"><tspan font-weight="700">Lectura:</tspan> el óvalo es un objetivo visible para el actor; «include» es obligatorio/reutilizado; «extend» es opcional según condición.</text>
+</svg>

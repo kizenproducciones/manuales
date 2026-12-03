@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Interoperabilidad BAT, PowerShell y Python">
+  <defs>
+    <style>
+      .title{font-size:28px;font-weight:700;fill:#0f172a}.sub{font-size:14px;fill:#475569}
+      .box{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}.lbl{font-size:15px;font-weight:700}
+      .txt{font-size:12px;fill:#475569}.code{font-size:11.5px;font-family:Consolas,monospace;fill:#0f172a}
+      .arr{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#m)}
+    </style>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1100" height="460" fill="#f8fafc"/>
+  <text x="40" y="46" class="title">BAT · PowerShell · Python: cuándo usar y cómo integrarlos</text>
+  <text x="40" y="70" class="sub">Usa la herramienta adecuada y delega cuando la tarea supera las fortalezas de BAT.</text>
+
+  <rect x="40" y="100" width="320" height="250" rx="14" class="box"/>
+  <rect x="40" y="100" width="320" height="42" rx="14" fill="#dbeafe"/>
+  <text x="60" y="127" class="lbl" fill="#1d4ed8">BAT / CMD</text>
+  <text x="60" y="162" class="txt">Fuerte en: wrappers simples, tareas legacy,</text>
+  <text x="60" y="180" class="txt">.bat rápidos, compatibilidad Windows.</text>
+  <text x="60" y="205" class="txt">Límite: JSON, objetos, errores complejos.</text>
+  <text x="60" y="235" class="code">copy, dir, ping, ipconfig</text>
+  <text x="60" y="257" class="code">if/errorlevel, for, call</text>
+  <text x="60" y="287" class="txt"><tspan font-weight="700">Llamar a otros:</tspan></text>
+  <text x="60" y="307" class="code">powershell -Command "..."</text>
+  <text x="60" y="327" class="code">python script.py</text>
+
+  <rect x="390" y="100" width="320" height="250" rx="14" class="box"/>
+  <rect x="390" y="100" width="320" height="42" rx="14" fill="#ede9fe"/>
+  <text x="410" y="127" class="lbl" fill="#6d28d9">PowerShell</text>
+  <text x="410" y="162" class="txt">Fuerte en: objetos .NET, admin Windows,</text>
+  <text x="410" y="180" class="txt">servicios, registro, WMI/CIM, REST/JSON.</text>
+  <text x="410" y="205" class="txt">Límite: más pesado para scripts muy simples.</text>
+  <text x="410" y="235" class="code">Get-Process, Get-Service</text>
+  <text x="410" y="257" class="code">Invoke-WebRequest, ConvertFrom-Json</text>
+  <text x="410" y="287" class="txt"><tspan font-weight="700">Llamar a otros:</tspan></text>
+  <text x="410" y="307" class="code">.\script.bat / cmd /c ...</text>
+  <text x="410" y="327" class="code">python script.py</text>
+
+  <rect x="740" y="100" width="320" height="250" rx="14" class="box"/>
+  <rect x="740" y="100" width="320" height="42" rx="14" fill="#dcfce7"/>
+  <text x="760" y="127" class="lbl" fill="#166534">Python</text>
+  <text x="760" y="162" class="txt">Fuerte en: lógica compleja, parsing, HTTP,</text>
+  <text x="760" y="180" class="txt">multiplataforma, librerías, testing.</text>
+  <text x="760" y="205" class="txt">Límite: requiere runtime/dependencias.</text>
+  <text x="760" y="235" class="code">pathlib, shutil, subprocess</text>
+  <text x="760" y="257" class="code">json, urllib, requests</text>
+  <text x="760" y="287" class="txt"><tspan font-weight="700">Llamar a otros:</tspan></text>
+  <text x="760" y="307" class="code">subprocess.run(["cmd","/c"...])</text>
+  <text x="760" y="327" class="code">subprocess.run(["powershell"...])</text>
+
+  <path d="M360,210 L390,210" class="arr"/><path d="M390,230 L360,230" class="arr"/>
+  <path d="M710,210 L740,210" class="arr"/><path d="M740,230 L710,230" class="arr"/>
+  <path d="M360,170 C520,130 580,130 740,170" class="arr" stroke-dasharray="6 5"/>
+
+  <rect x="40" y="375" width="1020" height="60" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="60" y="400" class="txt"><tspan font-weight="700">Regla práctica:</tspan> empieza en BAT si la tarea es simple; delega a PowerShell para administración Windows/objetos; delega a Python para lógica, parsing o portabilidad.</text>
+  <text x="60" y="420" class="txt"><tspan font-weight="700">Error común:</tspan> forzar BAT para parsear JSON o HTML complejo; es mejor llamar PowerShell/Python y registrar el resultado.</text>
+</svg>

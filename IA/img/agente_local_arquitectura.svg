@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="380" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Arquitectura de un agente local</text>
+<text x="40" y="70" font-size="14" fill="#475569">El agente recibe un objetivo, razona con un LLM local, usa herramientas y devuelve un resultado verificable.</text>
+<defs><marker id="i" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect x="40" y="130" width="160" height="80" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="240" y="130" width="180" height="80" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="460" y="110" width="180" height="120" rx="12" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="680" y="130" width="170" height="80" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<rect x="890" y="130" width="170" height="80" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<g font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle"><text x="120" y="160">Usuario</text><text x="330" y="160">Prompt/Objetivo</text><text x="550" y="150">LLM local</text><text x="765" y="160">Herramientas</text><text x="975" y="160">Resultado</text></g>
+<g font-size="11.5" fill="#475569" text-anchor="middle"><text x="120" y="180">tarea</text><text x="330" y="180">contexto</text><text x="550" y="172">planifica/razona</text><text x="550" y="190">decide acción</text><text x="550" y="208">Ollama/LM Studio</text><text x="765" y="180">archivos, shell, web</text><text x="975" y="180">respuesta/verificación</text></g>
+<path d="M200,170 L240,170 M420,170 L460,170 M640,170 L680,170 M850,170 L890,170" stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#i)"/>
+<path d="M765,210 C765,260 550,260 550,230" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#i)"/><text x="660" y="262" font-size="11" fill="#64748b">observación / bucle</text>
+<rect x="40" y="290" width="1020" height="60" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+<text x="60" y="315" font-size="12" fill="#9a3412"><tspan font-weight="700">Para qué sirve:</tspan> entender cómo un agente combina modelo y herramientas. <tspan font-weight="700">Error común:</tspan> darle herramientas sensibles sin límites ni revisión humana.</text>
+</svg>

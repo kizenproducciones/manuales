@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" font-family="Arial,Helvetica,sans-serif">
+<rect width="1100" height="360" fill="#f8fafc"/>
+<text x="40" y="46" font-size="28" font-weight="700" fill="#0f172a">Permisos en Linux</text>
+<text x="40" y="70" font-size="14" fill="#475569">Modelo rwx para usuario, grupo y otros; se gestiona con chmod, chown y chgrp.</text>
+<rect x="40" y="110" width="480" height="170" rx="12" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="60" y="140" font-size="14" font-weight="700" fill="#1d4ed8">Ejemplo: -rwxr-x---</text>
+<text x="60" y="172" font-size="12" font-family="Consolas,monospace" fill="#0f172a">user: rwx (7)  group: r-x (5)  others: --- (0)</text>
+<text x="60" y="200" font-size="12" fill="#475569">r=leer, w=escribir, x=ejecutar</text>
+<text x="60" y="226" font-size="12" fill="#475569">chmod 750 archivo  |  chmod u+x script.sh</text>
+<text x="60" y="252" font-size="12" fill="#475569">chown usuario:grupo archivo</text>
+<rect x="550" y="110" width="510" height="170" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+<text x="570" y="140" font-size="14" font-weight="700" fill="#9a3412">Buenas prácticas</text>
+<text x="570" y="170" font-size="12" fill="#475569">• Principio de mínimo privilegio.</text>
+<text x="570" y="194" font-size="12" fill="#475569">• Evitar chmod 777 en producción.</text>
+<text x="570" y="218" font-size="12" fill="#475569">• Usar sudo solo cuando sea necesario.</text>
+<text x="570" y="242" font-size="12" fill="#475569">• Revisar propiedad antes de cambiar permisos.</text>
+<rect x="40" y="300" width="1020" height="40" rx="8" fill="#ecfdf5" stroke="#86efac"/>
+<text x="60" y="325" font-size="12" fill="#166534"><tspan font-weight="700">Error común:</tspan> dar permisos amplios para "que funcione" y dejar un riesgo de seguridad.</text>
+</svg>

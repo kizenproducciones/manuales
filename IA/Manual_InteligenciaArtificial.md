@@ -1,4 +1,4 @@
-# Manual de Inteligencia Artificial
+﻿# Manual de Inteligencia Artificial
 
 > **Descripción:** Manual normalizado con formato profesional para consulta y mantenimiento.
 >
@@ -49,6 +49,14 @@
 
 ## 1. Objetivo del manual
 
+![Pipeline básico de un proyecto de IA](./img/pipeline_ia.svg)
+
+*Cómo leer el diagrama: el modelo es solo una etapa; los datos, la evaluación y el monitoreo determinan el valor real.*
+
+- **Para qué sirve:** entender el ciclo completo de una solución de IA.
+- **Cuándo usarlo:** al planificar un proyecto o evaluar una propuesta de IA.
+- **Error común:** concentrarse solo en el modelo y descuidar datos y métricas.
+
 Este documento sintetiza evidencia observable en las fuentes indicadas sobre usos de Inteligencia Artificial en laboratorio: generación de aplicaciones asistidas por IA, análisis multimodal (imagen + texto), asistencia culinaria, y resolución explicada paso a paso de problemas.
 
 El contenido prioriza lo verificable en los archivos inspeccionados. Cuando una fuente es una imagen y no puede leerse textualmente, se describe solo por nombre, metadatos visibles o contexto; no se inventa su contenido.
@@ -64,6 +72,14 @@ El contenido prioriza lo verificable en los archivos inspeccionados. Cuando una 
 | `NotebookLM Mind Map (2).png` | Imagen PNG | Nombre y tamaño observables; contenido visual no extraído textualmente. | Mencionada por contexto de nombre. |
 
 ## 3. Smart Fridge & Culinary Assistant
+
+![Tipos de IA y casos de uso](./img/tipos_ia.svg)
+
+*Cómo leer el diagrama: relaciona tipos de IA con problemas típicos; el caso Smart Fridge combina visión, recomendación y NLP.*
+
+- **Para qué sirve:** mapear capacidades de IA a necesidades concretas.
+- **Cuándo usarlo:** al definir alcance y componentes de una solución.
+- **Error común:** elegir técnica por moda en vez de por problema/datos.
 
 ### 3.1 Caso de uso solicitado
 
@@ -248,7 +264,7 @@ No se realizó extracción OCR ni interpretación visual en este entorno. Por po
 
 ## Infografía de síntesis analítica
 
-<p align="center"><img src="./img/infografia_sintesis_analitica_ia.svg" alt="Infografía de síntesis analítica: Inteligencia Artificial" width="100%" /></p>
+![Infografía de síntesis analítica: Inteligencia Artificial](./img/infografia_sintesis_analitica_ia.svg)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
@@ -257,6 +273,7 @@ No se realizó extracción OCR ni interpretación visual en este entorno. Por po
 
 | Versión | Fecha | Descripción |
 |---|---|---|
+| 1.1 | 2026-12-03 | Mejora didáctica: diagramas SVG de pipeline IA y tipos/casos de uso, bloques de lectura/uso/error común y normalización de imagen final a Markdown. |
 | 1.0 | 2026-12-03 | Normalización profesional y trazabilidad de origen. |
 
 ## Nota de mantenimiento y origen
