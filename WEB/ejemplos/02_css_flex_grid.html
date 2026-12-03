@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox y Grid</title>
+  <style>
+    :root { --bg:#f6f3e9; --pri:#2d375a; --card:#fff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: var(--bg); color: #222; padding: 1rem; }
+
+    /* Flexbox: barra superior */
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: var(--pri); color: #fff; padding: 1rem; border-radius: .5rem; }
+    .topbar nav { display: flex; gap: .75rem; flex-wrap: wrap; }
+    .topbar a { color: #fff; text-decoration: none; }
+
+    /* Grid: layout principal */
+    .layout { display: grid; grid-template-columns: 240px 1fr; gap: 1rem; margin-top: 1rem; }
+    .card { background: var(--card); padding: 1rem; border-radius: .5rem; border: 1px solid #ddd; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; }
+      .topbar { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Panel Web</h1>
+    <nav>
+      <a href="#">Inicio</a><a href="#">Productos</a><a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="card">
+      <h2>Sidebar</h2>
+      <p>Filtros o navegación secundaria.</p>
+    </aside>
+
+    <main class="card">
+      <h2>Contenido</h2>
+      <div class="cards">
+        <article class="card"><h3>Card 1</h3><p>Flexbox alinea, Grid distribuye.</p></article>
+        <article class="card"><h3>Card 2</h3><p>Responsive con media query.</p></article>
+        <article class="card"><h3>Card 3</h3><p>Usa unidades relativas.</p></article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

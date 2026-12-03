@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo HTML Semántico</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.4; }
+    header, footer { background: #2d375a; color: #fff; padding: 1rem; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; margin: 0; }
+    main { padding: 1rem; max-width: 900px; margin: auto; }
+    form { display: grid; gap: .5rem; max-width: 400px; }
+    input, button { padding: .5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Recetario Web</h1>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#" style="color:#fff">Inicio</a></li>
+        <li><a href="#contacto" style="color:#fff">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Receta destacada</h2>
+      <article>
+        <h3>Farfalle con tomates cherry</h3>
+        <p>Receta simple, fresca y rápida.</p>
+        <img src="corbatas.jpg" alt="Plato de farfalle con tomates cherry" width="320">
+      </article>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="correo">Correo</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2026 Ejemplo didáctico</small>
+  </footer>
+</body>
+</html>

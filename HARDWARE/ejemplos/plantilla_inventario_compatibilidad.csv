@@ -1,0 +1,10 @@
+tipo,componente,marca_modelo,especificacion,compatibilidad,estado,ubicacion,serial,fecha_revision,observaciones
+CPU,"","",Socket/Nucleos/Frecuencia/TDP,"Socket placa madre, BIOS soportada","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+Placa madre,"","",Chipset/Factor de forma/RAM soportada,"Gabinete, CPU, RAM, M.2/SATA","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+RAM,"","",Tipo DDR/Capacidad/Velocidad/Timings,"Placa madre y CPU","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+GPU,"","",VRAM/Consumo/Largo/Conectores,"PCIe, PSU, gabinete","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+Almacenamiento,"","",SATA/NVMe/Capacidad,"Puerto M.2/SATA, bahia","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+PSU,"","",Potencia/Certificacion/Conectores,"Consumo total, GPU/CPU","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+Gabinete,"","",Factor forma/Flujo aire/Bahias,"Placa madre, GPU, cooler","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+Refrigeracion,"","",Aire/Liquida/Altura/TDP soportado,"Socket, gabinete, RAM clearance","OK/Revision/Reemplazo","","","YYYY-MM-DD",""
+Monitor/Perifericos,"","",Resolucion/Conexion,"Puertos GPU/placa","OK/Revision/Reemplazo","","","YYYY-MM-DD",""

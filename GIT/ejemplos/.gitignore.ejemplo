@@ -1,0 +1,32 @@
+# Dependencias / build
+node_modules/
+dist/
+build/
+bin/
+obj/
+__pycache__/
+*.pyc
+
+# IDE / SO
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs / temporales
+*.log
+*.tmp
+*.swp
+
+# Entornos / secretos
+.env
+.env.*
+*.local
+*.secret
+secrets.json
+
+# Cobertura / caches
+.coverage
+coverage/
+.cache/

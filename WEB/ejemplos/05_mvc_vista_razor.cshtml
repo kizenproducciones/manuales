@@ -1,0 +1,53 @@
+@model IEnumerable<WebEjemplo.Models.Usuario>
+@{
+    ViewData["Title"] = "Usuarios";
+}
+
+<h1>Usuarios</h1>
+
+<p><a asp-action="Crear">Crear usuario</a></p>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Nombre</th>
+      <th>Email</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+  @foreach (var u in Model)
+  {
+    <tr>
+      <td>@u.Id</td>
+      <td>@u.Nombre</td>
+      <td>@u.Email</td>
+      <td>
+        <a asp-action="Editar" asp-route-id="@u.Id">Editar</a>
+        <form asp-action="Eliminar" method="post" style="display:inline">
+          @Html.AntiForgeryToken()
+          <input type="hidden" name="id" value="@u.Id" />
+          <button type="submit">Eliminar</button>
+        </form>
+      </td>
+    </tr>
+  }
+  </tbody>
+</table>
+
+@* Formulario Crear/Editar típico:
+@model WebEjemplo.Models.Usuario
+<form asp-action="Crear" method="post">
+  @Html.AntiForgeryToken()
+  <label asp-for="Nombre"></label>
+  <input asp-for="Nombre" />
+  <span asp-validation-for="Nombre"></span>
+
+  <label asp-for="Email"></label>
+  <input asp-for="Email" />
+  <span asp-validation-for="Email"></span>
+
+  <button type="submit">Guardar</button>
+</form>
+*@
