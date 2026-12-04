@@ -2,7 +2,9 @@
 
 **Asignatura:** Metodologías y Calidad del Software (MCSW) · 4.º semestre · TNS Analista Programador / Ingeniería de Sistemas  
 **Instituto Profesional Virginio Gómez — Sede Concepción, Chile** · **Docente:** Carla Rojas Viveros  
-**Versión:** Regeneración sintetizada desde anexos locales y fuentes del ramo.
+**Versión:** 1.2  
+**Fecha de actualización:** 2026-12-03  
+**Fuente de integración:** `\\192.168.0.10\server-pen\ARCHIVOS-LAB\ESTUDIOS\02_SEMESTRES\SEMESTRE 4-TNT-CSOF-MET-MED-CUL\METODOLOGIAS` (evaluación 3 calidad/ISO 9001, ruta crítica, informes Pressman/Sommerville, guías de ejercicios).
 
 ---
 
@@ -33,7 +35,7 @@ Este documento está diseñado para **estudiar, entender y aplicar** el ramo. Ca
 | 3 | Principios que guían la práctica | Principios de proceso, práctica, comunicación, modelado, pruebas y despliegue |
 | 4 | Ingeniería de requisitos | Elicitación, negociación, MoSCoW, IEEE 830, casos de uso, trazabilidad |
 | 5 | Modelado y diseño | 4 dimensiones, UML, arquitectura, MVC, capas, MER, host–target |
-| 6 | Construcción, pruebas y calidad | TDD, niveles de prueba, SQA, RTF, ISO, CMMI, métricas, DRE |
+| 6 | Construcci?n, pruebas y calidad | TDD, niveles, SQA, normas, m?tricas, ISO 9001/ITIL/CMMI, trazabilidad |
 | 7 | Gestión de proyectos | 4 P, W5HH, EDT, estimación, RACI, CPM/Gantt, riesgos, valor ganado |
 | 8 | Evolución y mantenimiento | Leyes de Lehman, tipos de mantenimiento, reingeniería, refactorización |
 | 9 | Casos de estudio guiados | MediRegion, NFC, SimulaFin, Pelotillehue, investigación chilena |
@@ -568,13 +570,35 @@ CRITERIO DE VERIFICACIÓN / ACEPTACIÓN:
 
 ### 6.5 Normas y modelos
 
-| Norma/modelo | Evalúa |
-|---|---|
-| **ISO 9001** (vía 9000-3/90003) | Proceso / SGC. No certifica directamente el código. |
-| **ISO/IEC 9126 → 25010** | Calidad del producto. |
-| **CMMI** | Madurez y control de procesos. |
+| Norma/modelo | Eval?a | Foco principal |
+|---|---|---|
+| **ISO 9001** (v?a 9000-3/ISO 90003) | Proceso / SGC certificable | ?La organizaci?n tiene procesos definidos, documentados y orientados al cliente? |
+| **ISO/IEC 9126 ? 25010** | Calidad del producto | Funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad, portabilidad/seguridad/compatibilidad. |
+| **IEEE 730 / IEEE 830** | Calidad en ciclo de vida / requisitos | SQA plan y estructura de requisitos. |
+| **CMMI** | Madurez y control de procesos | ?Qu? tan madura y predecible es la forma de construir software? |
+| **ITIL 4** | Operaci?n y servicio TI (ITSM) | ?C?mo se opera, soporta y mejora el software en producci?n? |
 
-**CMMI:** en las clases aparece 1–5; en el informe Sommerville aparece 0–5 (Incompleto, Realizado, Gestionado, Definido, Gestionado cuantitativamente, Optimizado). Precisa cuál escala usas.
+**ISO 9001:2015 (aplicado a software):**
+- **Enfoque basado en procesos:** entradas (requisitos) ? procesos controlados ? salidas (software/servicio).
+- **Ciclo PHVA/Deming:** Planificar (objetivos, riesgos, procedimientos), Hacer (ejecutar), Verificar (auditor?as, m?tricas, satisfacci?n), Actuar (corregir y estandarizar mejoras).
+- **7 principios de gesti?n de calidad:** enfoque al cliente, liderazgo, compromiso de las personas, enfoque a procesos, mejora, toma de decisiones basada en evidencia, gesti?n de las relaciones.
+- **Informaci?n documentada:** pol?ticas, registros de pruebas, actas de revisi?n y control de cambios. Certifica el SGC; **no** certifica directamente el c?digo ni prescribe t?cnicas de programaci?n.
+
+**CMMI (niveles de madurez 1-5, representaci?n escalonada):**
+| Nivel | Nombre | Caracter?stica |
+|---:|---|---|
+| 1 | Inicial | Procesos impredecibles/reactivos; ?xito depende de h?roes. |
+| 2 | Administrado | Proyectos planificados y controlados a nivel b?sico. |
+| 3 | Definido | Procesos estandarizados y documentados en la organizaci?n. |
+| 4 | Gestionado cuantitativamente | Control con m?tricas estad?sticas y objetivos cuantitativos. |
+| 5 | Optimizado | Mejora continua e innovaci?n basada en causas ra?z. |
+
+> **Nota de fuente:** algunas fuentes presentan escala 0-5 (incluyendo Incompleto). En examen/informe, declarar la escala usada y no mezclarlas.
+
+**ITIL 4 (ITSM):**
+- **SVS (Sistema de Valor del Servicio):** principios gu?a, gobernanza, cadena de valor del servicio, pr?cticas, mejora continua.
+- **Pr?cticas clave:** Gesti?n de Incidentes (restaurar servicio), Gesti?n de Problemas (causa ra?z), Gesti?n de Cambios/Change Enablement (controlar despliegues), Mesa de Servicios (punto ?nico de contacto), Gesti?n de Niveles de Servicio (SLA).
+- **Ejemplos SLA:** disponibilidad ? 99,9% mensual; respuesta a incidente cr?tico ? 2 horas (seg?n acuerdo).
 
 ### 6.6 Métricas e indicadores
 
@@ -584,15 +608,17 @@ CRITERIO DE VERIFICACIÓN / ACEPTACIÓN:
 | **Métrica** | Relación entre medidas. | 15 errores / 1 KLOC. |
 | **Indicador/KPI** | Métrica para decidir. | Densidad sobre umbral → no pasar a producción. |
 
-| Métrica | Fórmula | Uso |
-|---|---|---|
-| Densidad | `Defectos / KLOC` | Comparar módulos de distinto tamaño. |
-| McCabe | `V(G)=Decisiones+1=E-N+2` | Complejidad y base de casos de prueba. |
-| MTBF/MTTR | `MTBF=MTTF+MTTR`; `MTTR=Tiempo reparación/fallos` | Confiabilidad y soporte. |
-| Disponibilidad | `Tiempo activo / Tiempo total × 100` | % operativo. |
-| DRE | `E/(E+D)` | Eficacia eliminando defectos antes de entrega. |
+| Indicador/KPI | Fórmula / Definición | Umbral/referencia | Frecuencia típica |
+|---|---|---|---|
+| **DRE** | `E/(E+D)` (E=errores antes de entrega; D=defectos en producción) | ≥ 85% (referencia de clase) | Por liberación/cierre de pruebas |
+| **Densidad de defectos** | `Defectos / KLOC` | Umbral definido por proyecto/equipo | Por iteración / antes-después de pruebas |
+| **Disponibilidad** | `Tiempo activo / Tiempo total × 100` | ≥ 99,9% (referencia SLA) | Continua/mensual |
+| **MTBF** | `Tiempo operativo / N° fallos` | Según SLA | Mensual/por incidente |
+| **MTTR** | `Tiempo reparación / N° fallos` | Según SLA | Por incidente |
+| **Complejidad ciclomática (McCabe)** | `V(G)=Decisiones+1=E-N+2` | Baja para facilitar pruebas/mantenimiento | En revisión de código |
+| **Tiempo respuesta incidente crítico** | Tiempo desde registro ticket hasta respuesta inicial | ≤ 2 horas (ejemplo SLA) | Por incidente/mensual |
 
-> **Trampa:** la `E` de McCabe son arcos; la `E` de DRE son errores detectados antes de entrega.
+> **Trampa:** la `E` de McCabe son arcos; la `E` de DRE son errores detectados antes de entrega. `MTBF = MTTF + MTTR` (MTTF es tiempo hasta falla; MTTR es reparación).
 
 ### 6.7 Caso teatro (trazabilidad)
 
@@ -603,6 +629,18 @@ Sistema de entradas de teatro con **TEATROS** (catálogo) y **VERIBANK** (pagos)
 **Trampas:** decir que ISO 9001 evalúa código; confundir MTBF con MTTF; normalizar mal la densidad; omitir condición de prueba.
 
 **Autoevaluación:** (1) Diferencia verificación/validación. (2) Enumera niveles de prueba. (3) Calcula DRE con E=42, D=18. (4) ¿Qué evalúa ISO 9001? (5) ¿Qué es una RTF?
+
+### 6.8 Aplicación integrada de modelos de calidad (caso de curso)
+
+Ejemplo de aplicación gradual (sistema web de reservas/entradas, caso de evaluación):
+
+| Fase | Modelo/mecanismo | Aplicación |
+|---|---|---|
+| Requisitos y planificación (Sem. 1-3) | ISO 9001 (Plan PHVA), CMMI (Req/Plan) | Formalizar reglas de reserva/cobro, estimaciones, riesgos y control documental. |
+| Construcción y pruebas (Sem. 4-11) | SQA, RTF, Git/SCM, V&V, ISO 9001 (Check) | Revisiones, pruebas, control de versiones, métricas DRE/densidad. |
+| Producción y soporte (Sem. 12+) | ITIL 4 (Incidentes, Problemas, Cambios, SLA, Service Desk), ISO 9001 (Act) | Controlar despliegues, restablecer servicio, analizar causa raíz, mejorar continuamente. |
+
+**Idea clave:** ISO 9001, CMMI e ITIL no compiten; cubren dimensiones distintas (gestión/SGC, madurez de ingeniería, operación/servicio). Su adopción viable es gradual y modular.
 
 ---
 
@@ -636,6 +674,14 @@ Sistema de entradas de teatro con **TEATROS** (catálogo) y **VERIBANK** (pagos)
 | PERT | `Te = (O + 4M + P) / 6`. |
 | COCOMO II | Composición de aplicación, diseño temprano, posarquitectura. |
 | Story points / Planning Poker | Estimación relativa ágil (Fibonacci). |
+
+**Ejemplo de estimación formal (caso de curso, sistema reservas/entradas):**
+- **Esfuerzo:** 1.200 horas/hombre (análisis, desarrollo, QA, soporte).
+- **Cronograma:** 12 semanas (Req/Diseño 1-3; Construcción/Integración 4-8; Pruebas/QA 9-11; Puesta en marcha 12).
+- **Costo:** tarifa $25.000 CLP/hora → total $30.000.000 CLP.
+- **Impacto QA:** 20% del esfuerzo (240 h/h, $6.000.000 CLP) en RTF, pruebas y SQA. Costo preventivo que reduce riesgo de defectos tardíos (corregir en producción puede costar hasta 100x según Pressman) y pérdidas operativas (caídas, cobros duplicados, sobreventa).
+
+> **Sanitización:** valores de ejemplo didáctico; no corresponden a costos contractuales reales.
 
 ### 7.4 RACI y cronograma
 
@@ -1007,3 +1053,9 @@ SimulaFin       = meses = piso(totalDisponible / totalEgresos)
 
 *Infografía didáctica de síntesis analítica: contexto, constantes, variables, relaciones, funciones, procesos, resultados y tests/pruebas.*
 
+## Control de cambios
+
+| Versión | Fecha | Descripción |
+|---|---|---|
+| 1.2 | 2026-12-03 | Integración de contenido desde `02_SEMESTRES/SEMESTRE 4-TNT-CSOF-MET-MED-CUL/METODOLOGIAS`: ISO 9001 (PHVA, 7 principios), ITIL 4 (SVS/prácticas/SLA), CMMI niveles 1-5, KPI ampliados, ejemplo de estimación/QA en CLP, aplicación integrada por fases y actualización de fuentes. |
+| 1.1 | 2026-12-03 | Normalización didáctica previa y síntesis analítica. |
